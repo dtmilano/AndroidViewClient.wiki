@@ -1,6 +1,11 @@
 External Resources
 ==================
 
+Screencasts and videos
+----------------------
+  * [AndroidViewClient setting display brightness with statusbar](http://www.youtube.com/watch?v=A6gNnO9Z0h4&feature=plcp)
+  * [AndroidViewClient setting display brighness](http://www.youtube.com/watch?v=JmnpgF-pVh4&feature=plcp)
+
 Posts
 -----
 This is the list of posts containing some extra information or examples about **AndroidViewClient** and its usage:
