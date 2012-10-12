@@ -42,3 +42,20 @@ Source
     
     device, serialno = ViewClient.connectToDeviceOrExit()
     ViewClient(device=device, serialno=serialno).traverse(transform=ViewClient.TRAVERSE_CIT)
+
+Result
+------
+Running the previous script when a device or emulator is connected produces:
+
+      ...
+      com.android.launcher2.CellLayout id/cell3 None
+                  com.android.launcher2.ShortcutAndWidgetContainer NO_ID None
+                     com.android.launcher2.BubbleTextView NO_ID Email
+                     com.android.launcher2.LauncherAppWidgetHostView NO_ID None
+                        android.widget.AnalogClock id/0x7f0f0014 None
+                     com.android.launcher2.BubbleTextView NO_ID Camera
+                     com.android.launcher2.BubbleTextView NO_ID Settings
+                     com.android.launcher2.BubbleTextView NO_ID Gallery
+                     com.android.launcher2.LauncherAppWidgetHostView NO_ID None
+                        android.widget.LinearLayout id/0x7f080167 None
+      ...
