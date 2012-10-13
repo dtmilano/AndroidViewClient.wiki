@@ -10,10 +10,14 @@ Example
 =======
 Device
 ------
-<image-here>
+The device shows several shortcuts, like Email, Camera, Settings, Gallery and the Clock widget.
+
+[[images/emulator-launcher-shortcuts.png]]
 
 Source
 ------
+We call this script `dump.py`
+
     #! /usr/bin/env monkeyrunner
     '''
     Copyright (C) 2012  Diego Torres Milano
@@ -49,7 +53,11 @@ Source
 
 Result
 ------
-Running the previous script when a device or emulator is connected produces:
+Running the previous script as:
+
+    $ ./dump.py
+
+produces:
 
       ...
       com.android.launcher2.CellLayout id/cell3 None
