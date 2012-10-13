@@ -12,7 +12,7 @@ Device
 ------
 The device shows several shortcuts, like Email, Camera, Settings, Gallery and the Clock widget.
 
-[[images/emulator-launcher-shortcuts.png]]
+[[images/emulator-launcher-shortcuts.png|width=300px]]
 
 Source
 ------
