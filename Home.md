@@ -8,6 +8,10 @@ Installation
 
 Example
 =======
+Device
+------
+<image-here>
+
 Source
 ------
     #! /usr/bin/env monkeyrunner
