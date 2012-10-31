@@ -8,6 +8,9 @@ Installation
 
 Example
 =======
+This is just an illustrative quick example of **AndoidViewClient** capabilities.
+The complete set of examples can be found [here](https://github.com/dtmilano/AndroidViewClient/tree/master/AndroidViewClient/examples).
+
 Device
 ------
 The device shows several shortcuts, like Email, Camera, Settings, Gallery and the Clock widget.
