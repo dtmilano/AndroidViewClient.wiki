@@ -6,6 +6,12 @@ Installation
 ============
 **AndroidViewClient** does not require installation to be used. You only need to download the source distribution and set the environment variable `ANDROID_VIEW_CLIENT_HOME` or `PYTHONPATH` to allow the `monkeyrunner` interpreter to find the required modules.
 
+Select the correct implementation
+=================================
+Depending on various conditions some implementation may be the correct for your case.
+
+[[images/select-implementation-activity-diagram.png|width=600px]]
+
 Example
 =======
 This is just an illustrative quick example of **AndoidViewClient** capabilities.
@@ -74,3 +80,4 @@ produces:
                      com.android.launcher2.LauncherAppWidgetHostView NO_ID None
                         android.widget.LinearLayout id/0x7f080167 None
       ...
+
