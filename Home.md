@@ -68,7 +68,7 @@ Result
 ------
 Running the previous script as:
 
-    $ ./dump.py
+    $ ./dump.py [serialno]
 
 produces:
 
