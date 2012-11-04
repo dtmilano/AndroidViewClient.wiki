@@ -12,6 +12,8 @@ Depending on various conditions some implementation may be the correct for your 
 
 [[images/select-implementation-activity-diagram.png|width=600px]]
 
+See also [[Secure mode]].
+
 Example
 =======
 This is just an illustrative quick example of **AndoidViewClient** capabilities.
