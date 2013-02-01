@@ -1,3 +1,9 @@
+**AndroidViewClient** has two possible back-ends:
+* ViewServer
+* UiAutomator
+
+**UiAutomator** works on Android API 16 and higher, so if your device has a previous version your only alternative is **ViewServer**.
+
 System **ViewServer** is started only the device is not considered secure.
 
 ```java
@@ -7,7 +13,7 @@ System **ViewServer** is started only the device is not considered secure.
     }
 ```
 
-The properties involved are
+The properties involved to consider a device secure are
 
 ```java
 private static final String SYSTEM_SECURE = "ro.secure";
