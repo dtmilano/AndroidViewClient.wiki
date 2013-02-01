@@ -12,6 +12,8 @@ Depending on various conditions some implementation may be the correct for your 
 
 [[images/select-implementation-activity-diagram.png|width=800px]]
 
+[full size image](https://raw.github.com/wiki/dtmilano/AndroidViewClient/images/select-implementation-activity-diagram.png)
+
 See also [[Secure mode]].
 
 Example
@@ -84,4 +86,3 @@ produces:
                      com.android.launcher2.LauncherAppWidgetHostView NO_ID None
                         android.widget.LinearLayout id/0x7f080167 None
       ...
-
