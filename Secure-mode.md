@@ -30,6 +30,20 @@ when run, this oneliner will tell you if **AndroidViewClient** could work on you
 
     System is secure: AVC won't work
 
+## Hierarchyviewer
+
+`hierarchyviewer` is one of the standard Android tools (now deprecated in favor of `tools/monitor`) and it's described [here](http://developer.android.com/tools/help/hierarchy-viewer.html).
+
+For its operation `hierarchyviewer` uses the same **ViewServer** as **AndroidViewClient** so if you have doubts about it working on your device just try to run
+
+    $ hierarchyviewer
+
+and if you receive a message like this
+
+    00:00:00 E/hierarchyviewer: Unable to debug device 0123456789
+
+then neither **AndroidViewClient** or `hierarchyviewer` will work unless you follow (at your own risk) some of the instructions mentioned in Resources.
+
 
 ## Resources
 * [patch the kernel image boot.img](http://discuz-android.blogspot.ca/2010/08/patch-kernel-image-bootimg.html)
