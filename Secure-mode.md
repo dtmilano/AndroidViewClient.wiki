@@ -30,6 +30,11 @@ when run, this oneliner will tell you if **AndroidViewClient** could work on you
 
     System is secure: AVC won't work
 
+If you run it against any emulator (which is always not secure) it will return
+
+    System is not secure: AVC will work
+
+
 ## Hierarchyviewer
 
 `hierarchyviewer` is one of the standard Android tools (now deprecated in favor of `tools/monitor`) and it's described [here](http://developer.android.com/tools/help/hierarchy-viewer.html).
