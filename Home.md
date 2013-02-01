@@ -10,7 +10,7 @@ Select the correct implementation
 =================================
 Depending on various conditions some implementation may be the correct for your case.
 
-[[images/select-implementation-activity-diagram.png|width=600px]]
+[[images/select-implementation-activity-diagram.png|width=800px]]
 
 See also [[Secure mode]].
 
