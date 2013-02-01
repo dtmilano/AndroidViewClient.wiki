@@ -23,7 +23,7 @@ private static final String SYSTEM_DEBUGGABLE = "ro.debuggable";
 This oneliner can be used to test these properties
 
 ```bash
-$ (eval $(adb -s <serialno> shell getprop | egrep '\[ro\.secure]|\[ro\.debuggable]' | sed 's/\./_/g; s/]: /=/g; s/[][\r]//g'); [[ 1 == $ro_secure && 0 == $ro_debuggable ]] && echo "System is secure: AVC won't work" || echo "System is not secure: AVC will work")
+$ (eval $(adb  shell getprop | dos2unix | egrep '\[ro\.secure]|\[ro\.debuggable]' | sed 's/\./_/g; s/]: /=/g; s/[][]//g'); [[ 1 == $ro_secure && 0 == $ro_debuggable ]] && echo "System is secure: AVC won't work" || echo "System is not secure: AVC will work")
 ```
 
 ## Resources
