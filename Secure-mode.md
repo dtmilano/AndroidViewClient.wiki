@@ -4,7 +4,7 @@
 
 **UiAutomator** works on Android API 16 and higher, so if your device has a previous version your only alternative is **ViewServer**.
 
-System **ViewServer** is started only the device is not considered secure.
+System **ViewServer** is started only when the device is not considered secure.
 
 ```java
     private boolean isSystemSecure() {
