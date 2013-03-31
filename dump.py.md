@@ -35,33 +35,32 @@ For example:
         [-c|--center] [serialno]
 
 
-## -H|--help
+## -H | --help
 Prints the help message and command line usage
 
-## -V|--verbose
+## -V | --verbose
 Sets the verbose mode for ViewClient.
 
-## -I|--ignore-secure-device
+## -I | --ignore-secure-device
 Ignores that a device is in secured as explained in [secure mode](Secure-mode).
 
-## -F|--force-view-server-use
+## -F | --force-view-server-use
 Forces the use of *ViewServer* even if the conditions to use *UiAutomator* are present. These conditions are depicted in [Select the correct implementation](wiki#select-the-correct-implementation).
 Basically, if the device run on *API 16* or greater it can use *UiAutomator*, but if for some reason you want to still use the previous *ViewServer* method you can force it using this option.
 
 *ViewServer* is much slower than *UiAutomator*, so it seems there are no reasons to use it when the latter is available. However there is one reason that may have some weight and this is the availability of the same View ID's used in the layouts.
 
-## -S|--do-not-start-view-server
+## -S | --do-not-start-view-server
 Avoids starting the *ViewServer* even when it's not present on the device.
 
-## -i|--uniqueIds
+## -i | --uniqueIds
 Dumps unique ID's for all the Views. Sometimes Views have no unique ID's or even no ID's at all. This option generates a unique ID for each View and is printed in the dump.
 
 ## -x|--position
 Dumps the Views' positions on the screen as (top, left, width, height)
 
-## -d|--content-description
+## -d | --content-description
 Dumps the content description for each View. *NAF* is printed for Views with no content description.
 
-## -c|--center
+## -c | --center
 Dumps the View center coordinates as (x, y).
-  
