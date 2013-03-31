@@ -43,6 +43,7 @@ Sets the verbose mode for ViewClient.
 
 ## -I | --ignore-secure-device
 Ignores that a device is in secured as explained in [secure mode](Secure-mode).
+
 This is useful when used in combination with [LocalViewServer](LocalViewServer).
 
 ## -F | --force-view-server-use
@@ -53,6 +54,8 @@ Basically, if the device run on *API 16* or greater it can use *UiAutomator*, bu
 
 ## -S | --do-not-start-view-server
 Avoids starting the *ViewServer* even when it's not present on the device.
+
+This is useful when used in combination with [LocalViewServer](LocalViewServer).
 
 ## -i | --uniqueIds
 Dumps unique ID's for all the Views. Sometimes Views have no unique ID's or even no ID's at all. This option generates a unique ID for each View and is printed in the dump.
