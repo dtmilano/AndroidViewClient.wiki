@@ -79,7 +79,7 @@ Specifies the serial number of the device to use if the device serial number can
 This examples uses *UiAutomator* as the API 16 present in the emulator allows it. Dumps center coordinates.
 Also sets verbose output.
 
-    dump.py -Vc
+    $ dump.py -Vc
 
 the dump obtained is
 
@@ -129,3 +129,10 @@ android.widget.FrameLayout id/no_id/1  (400, 608)
                               android.widget.TextView id/no_id/39 Widget Preview (720, 933)
 
 ```
+
+The lines at the beginning are the verbose description of the connection. Because no *serialno* was specified on the command line the regular expression *.** that matches any device or emulator is used. In this case the only device present is the emulator-5554.
+
+It's not possible to determine the serial number for the emulator and thus the warning tells us that emulator-5554 was assumed.
+
+Following we have the View tree for the emulator in that precise moment.
+The class for each View is printed as well as the assigned IDs, the text if any and center's coordinates.
