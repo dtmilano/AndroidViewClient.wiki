@@ -26,7 +26,8 @@ For example:
     export ANDROID_VIEW_CLIENT_HOME=/home/user/workspace/AndroidViewClient/AndroidViewClient
 
 # Usage
-    usage: dump.py [-H|--help] [-V|--verbose] [-I|--ignore-secure-device] [-F|--force-view-server-use] 
-        [-S|--do-not-start-view-server] [-i|--uniqueId] [-x|--position] [-d|--content-description]
+    usage: dump.py [-H|--help] [-V|--verbose] [-I|--ignore-secure-device] 
+        [-F|--force-view-server-use] [-S|--do-not-start-view-server]
+        [-i|--uniqueId] [-x|--position] [-d|--content-description]
         [-c|--center] [serialno]
 
