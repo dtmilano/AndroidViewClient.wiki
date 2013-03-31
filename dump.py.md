@@ -68,3 +68,6 @@ Dumps the content description for each View. *NAF* is printed for Views with no 
 
 ## -c | --center
 Dumps the View center coordinates as (x, y).
+
+## serialno
+Specifies the serial number of the device to use if the device serial number cannot be determined automatically for some reason or if there are several devices connected.
