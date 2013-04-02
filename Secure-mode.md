@@ -45,6 +45,8 @@ dump.py: ERROR: Device is secure, AndroidViewClient won't work.
     secure=1 debuggable=0 version=15 ignoresecuredevice=False
 ```
 
+See detailed information about [[dump.py]].
+
 ## Hierarchyviewer
 
 `hierarchyviewer` is one of the standard Android tools (now deprecated in favor of `tools/monitor`) and it's described [here](http://developer.android.com/tools/help/hierarchy-viewer.html).
