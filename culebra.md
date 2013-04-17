@@ -181,9 +181,10 @@ no_id35 = vc.findViewWithContentDescriptionOrRaise(re.compile('Bookmarks'))
 no_id40 = vc.findViewWithContentDescriptionOrRaise(re.compile('Calendar'))
 ```
 
-The lines at the beginning are the verbose description of the connection. Because no *serialno* was specified on the command line the regular expression `.*` that matches any device or emulator is used. In this case the only device present is the emulator-5554.
+The generated script uses `shebang` as shebang to be able to easily locate [[AndroidViewClient]] and simplify imports.
+Then the usual device connection and [[ViewClient]] instantiation. Once the [[ViewClient]] reference is obtained a series of method calls are generated locating the Views currently on the device screen.
+In this particular case, because we specified it in [[culebra]] command line we are generating only *content description* calls and using regular expressions as arguments.
 
-It's not possible to determine the serial number for the emulator and thus the warning tells us that emulator-5554 was assumed.
+Because no *serialno* was specified on the command line the regular expression `.*` that matches any device or emulator is used. In this case the only device present is the *emulator-5554*.
 
-Following we have the View tree for the emulator in that precise moment.
-The class for each View is printed as well as the assigned IDs, the text if any and center's coordinates.
+It's not possible to determine the serial number for the emulator and thus the warning tells us that *emulator-5554* was assumed.
