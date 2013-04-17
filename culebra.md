@@ -140,55 +140,49 @@ This examples uses *UiAutomator* as the API 16 present in the emulator allows it
 Dumps center coordinates.
 Also sets verbose output.
 
-    $ dump.py -Vc
+    $ culebra -i false -d true -r -j true
 
-the dump obtained is
+the script obtained is
 
-```
-Connecting to a device with serialno=.* with a timeout of 60 secs...
-Connected to device with serialno=.*
-/home/user/workspace/AndroidViewClient/AndroidViewClient/src/com/dtmilano/android/viewclient.py:1076: UserWarning: Running on emulator but no serial number was specified then 'emulator-5554' is used
-  warnings.warn("Running on emulator but no serial number was specified then 'emulator-5554' is used")
-android.widget.FrameLayout id/no_id/1  (400, 608)
-   android.widget.LinearLayout id/no_id/2  (400, 608)
-      android.widget.FrameLayout id/no_id/3  (400, 624)
-         android.widget.FrameLayout id/no_id/4  (400, 624)
-            android.widget.TabHost id/no_id/5  (400, 624)
-               android.widget.LinearLayout id/no_id/6  (400, 624)
-                  android.widget.FrameLayout id/no_id/7  (400, 84)
-                     android.widget.TabWidget id/no_id/8  (400, 84)
-                        android.widget.TextView id/no_id/9 Apps (47, 84)
-                        android.widget.TextView id/no_id/10 Widgets (155, 84)
-                  android.widget.FrameLayout id/no_id/11  (400, 670)
-                     android.view.View id/no_id/12  (400, 670)
-                        android.view.View id/no_id/13  (400, 659)
-                           android.view.View id/no_id/14  (400, 669)
-                              android.widget.TextView id/no_id/15 --HW Drawing Performance (80, 229)
-                              android.widget.TextView id/no_id/16 API Demos (240, 229)
-                              android.widget.TextView id/no_id/17 Browser (400, 229)
-                              android.widget.TextView id/no_id/18 Calculator (560, 229)
-                              android.widget.TextView id/no_id/19 Calendar (720, 229)
-                              android.widget.TextView id/no_id/20 Camera (80, 405)
-                              android.widget.TextView id/no_id/21 Clock (240, 405)
-                              android.widget.TextView id/no_id/22 Custom Locale (400, 405)
-                              android.widget.TextView id/no_id/23 Dev Settings (560, 405)
-                              android.widget.TextView id/no_id/24 Dev Tools (720, 405)
-                              android.widget.TextView id/no_id/25 Downloads (80, 581)
-                              android.widget.TextView id/no_id/26 Gallery (240, 581)
-                              android.widget.TextView id/no_id/27 Gestures Builder (400, 581)
-                              android.widget.TextView id/no_id/28 HW Drawing Performance (560, 581)
-                              android.widget.TextView id/no_id/29 Messaging (720, 581)
-                              android.widget.TextView id/no_id/30 Music (80, 757)
-                              android.widget.TextView id/no_id/31 People (240, 757)
-                              android.widget.TextView id/no_id/32 Phone (400, 757)
-                              android.widget.TextView id/no_id/33 ResourcesActivity (560, 757)
-                              android.widget.TextView id/no_id/34 SampleActivity (720, 757)
-                              android.widget.TextView id/no_id/35 Search (80, 933)
-                              android.widget.TextView id/no_id/36 Settings (240, 933)
-                              android.widget.TextView id/no_id/37 Speech Recorder (400, 933)
-                              android.widget.TextView id/no_id/38 Trashcan2Activity (560, 933)
-                              android.widget.TextView id/no_id/39 Widget Preview (720, 933)
+``` python
+#! /usr/bin/env shebang monkeyrunner -plugin $ANDROID_VIEW_CLIENT_HOME/bin/androidviewclient-2.3.11.jar @!
+# -*- coding: utf-8 -*-
+'''
+Copyright (C) 2013  Diego Torres Milano
+Created on 2013-04-16 by Scripter v0.9.5
 
+                      __    __    __    __
+                     /  \  /  \  /  \  /  \ 
+____________________/  __\/  __\/  __\/  __\_____________________________
+___________________/  /__/  /__/  /__/  /________________________________
+                   | / \   / \   / \   / \   \___
+                   |/   \_/   \_/   \_/   \    o \ 
+                                           \_____/--<
+@author: diego
+@author: Jennifer E. Swofford (ascii art snake)
+'''
+
+
+import re
+import sys
+import os
+
+
+from com.dtmilano.android.viewclient import ViewClient
+
+from com.android.monkeyrunner import MonkeyRunner, MonkeyDevice
+  
+device, serialno = ViewClient.connectToDeviceOrExit()
+vc = ViewClient(device, serialno)
+
+no_id9 = vc.findViewWithContentDescriptionOrRaise(re.compile('Apps'))
+no_id10 = vc.findViewWithContentDescriptionOrRaise(re.compile('Widgets'))
+no_id15 = vc.findViewWithContentDescriptionOrRaise(re.compile('Analog clock'))
+no_id20 = vc.findViewWithContentDescriptionOrRaise(re.compile('API Demos'))
+no_id25 = vc.findViewWithContentDescriptionOrRaise(re.compile('ApiDemos'))
+no_id30 = vc.findViewWithContentDescriptionOrRaise(re.compile('Bookmark'))
+no_id35 = vc.findViewWithContentDescriptionOrRaise(re.compile('Bookmarks'))
+no_id40 = vc.findViewWithContentDescriptionOrRaise(re.compile('Calendar'))
 ```
 
 The lines at the beginning are the verbose description of the connection. Because no *serialno* was specified on the command line the regular expression `.*` that matches any device or emulator is used. In this case the only device present is the emulator-5554.
