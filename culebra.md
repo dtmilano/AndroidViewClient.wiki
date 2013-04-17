@@ -183,7 +183,7 @@ no_id40 = vc.findViewWithContentDescriptionOrRaise(re.compile('Calendar'))
 
 The generated script uses `shebang` as shebang to be able to easily locate [[AndroidViewClient]] and simplify imports.
 Then the usual device connection and [[ViewClient]] instantiation. Once the [[ViewClient]] reference is obtained a series of method calls are generated locating the Views currently on the device screen.
-In this particular case, because we specified it in [[culebra]] command line we are generating only *content description* calls and using regular expressions as arguments.
+In this particular case, because we specified it in [[culebra]] command line we are generating only **content description** calls and using regular expressions as arguments.
 
 Because no *serialno* was specified on the command line the regular expression `.*` that matches any device or emulator is used. In this case the only device present is the *emulator-5554*.
 
