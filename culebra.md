@@ -134,6 +134,7 @@ This examples uses *UiAutomator* as the API 16 present in the emulator allows it
 
 [[images/device-2013-04-16-201335.png|width=400px]]
 
+### Command line
 The following command line creates the script not using IDs, using content description regexps to find the views and using the AndroidViewClient jar file
 
     $ culebra -i false -d true -r -j true
@@ -181,10 +182,31 @@ no_id35 = vc.findViewWithContentDescriptionOrRaise(re.compile('Bookmarks'))
 no_id40 = vc.findViewWithContentDescriptionOrRaise(re.compile('Calendar'))
 ```
 
+### Brief description
 The generated script uses `shebang` as shebang to be able to easily locate [[AndroidViewClient]] and simplify imports.
 Then the usual device connection and [[ViewClient]] instantiation. Once the [[ViewClient]] reference is obtained a series of method calls are generated locating the Views currently on the device screen.
 In this particular case, because we specified it in [[culebra]] command line we are generating only **content description** calls and using regular expressions as arguments.
+You can take a look at the screenshot presented before and check that the main Views, having a valid content description, are the ones in the script.
 
 Because no *serialno* was specified on the command line the regular expression `.*` that matches any device or emulator is used. In this case the only device present is the *emulator-5554*.
 
 It's not possible to determine the serial number for the emulator and thus the warning tells us that *emulator-5554* was assumed.
+
+### Executing the generated script
+If we save the generated script we can execute it at a later time.
+
+    $ culebra -i false -d true -r -j true > example1.py
+    $ chmod +x example1.py
+
+Now, when we execute the script, and the device contains the same screen, that is the same Views (strictly speaking Views with the same **content description** as before as we are not imposing any other rules in this simple example) the script will exit with no errors
+ 
+    $ ./example1.py
+
+However, if we change the screen, let's say manually selecting the **Apps** tab and run the script again
+
+    $ ./example1.py
+    ...
+    com.dtmilano.android.viewclient.ViewNotFoundException: Couldn't find View with content-desc that matches 'Analog clock' in tree with root=ROOT
+    ...
+
+We receive the exception telling us that a View with a **content description** matching 'Alarm clock' was not found. 
