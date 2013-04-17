@@ -149,7 +149,7 @@ the script obtained is
 # -*- coding: utf-8 -*-
 '''
 Copyright (C) 2013  Diego Torres Milano
-Created on 2013-04-16 by Scripter v0.9.5
+Created on 2013-04-16 by Culebra v0.9.5
 
                       __    __    __    __
                      /  \  /  \  /  \  /  \ 
