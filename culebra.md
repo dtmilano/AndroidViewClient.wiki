@@ -112,9 +112,6 @@ Generates unit test script.
 ## -j, --use-jar=BOOL
 Whether to use the `jar` and appropriate `shebang` to run script.
 
-## -x|--position
-Dumps the Views' positions on the screen as (top, left, width, height)
-
 ## -D, --use-dictionary=BOOL
 Use a dictionary to store the Views found.
 
@@ -131,14 +128,13 @@ Specifies the serial number of the device to use if the device serial number can
 
 # Examples
 
-## UiAutomator dumping Views center coordinates (emulator, version 4.2)
+## Finding Views with specific content description (emulator, version 4.2)
 
 This examples uses *UiAutomator* as the API 16 present in the emulator allows it.
 
-[[images/device-2013-03-31-024223.png|width=400px]]
+[[images/device-2013-04-16-201335.png|width=400px]]
 
-Dumps center coordinates.
-Also sets verbose output.
+The following command line creates the script not using IDs, using content description regexps to find the views and using the AndroidViewClient jar file
 
     $ culebra -i false -d true -r -j true
 
