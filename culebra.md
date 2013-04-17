@@ -22,11 +22,10 @@ It conveys the full power of [AndroidViewClient](https://github.com/dtmilano/And
 
 [dump.py](dump.py) is a script that helps obtaining the _dump_ of the content of the screen currently present on a device or emulator. `dump.py` provides the result as a tree of Views representing the logical content of the screen.
 
-In a similar fashion, `culebra` generates a script, the logically represents and verifies the content of the screen, but instead of comparing bitmaps or using character recognition  
+In a similar fashion, `culebra` generates a script, the logically represents and verifies the content of the screen, but instead of comparing bitmaps or using optical character recognition it uses Views properties as main component. In this script `culebra` can find and verify the existence of Views having a specific ID, some text or text matching some pattern or content descriptions.  
 
 Some time ago, I wrote an article about [visual image comparison in monkeyrunner](http://dtmilano.blogspot.ca/2011/04/monkeyrunner-visual-image-comparison.html), which is also a valid approach for some situations, but the ability to obtain the tree of Views provides a flexibility and effectiveness very difficult to parallel using graphical methods. One of the advantages is the device, screen, resolution and density independence that allows to run the same test on different devices.
 
-Power came at the cost of simplicity and some command line options were added to permit `dump.py` be used in a variety of cases.
 
 # Environment
 In order to run `dump.py` and any other [AndroidViewClient](https://github.com/dtmilano/AndroidViewClient) script some environment variables should be provided containing the right values that allow the script to find other components.
