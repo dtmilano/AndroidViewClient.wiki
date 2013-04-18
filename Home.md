@@ -12,9 +12,11 @@ Depending on various conditions some implementation may be the correct for your 
 
 [[images/select-implementation-activity-diagram.png|width=800px]]
 
-[full size image](https://raw.github.com/wiki/dtmilano/AndroidViewClient/images/select-implementation-activity-diagram.png)
+View [full size image](https://raw.github.com/wiki/dtmilano/AndroidViewClient/images/select-implementation-activity-diagram.png)
 
-See also [[Secure mode]].
+See also:
+* [[Secure mode]]
+* [[LocalViewServer]]
 
 Example
 =======
