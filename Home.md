@@ -4,7 +4,7 @@ AndroidViewClient
 
 Installation
 ============
-**AndroidViewClient** does not require installation to be used. You only need to download the source distribution and set the environment variable `ANDROID_VIEW_CLIENT_HOME` or `PYTHONPATH` to allow the `monkeyrunner` interpreter to find the required modules.
+**AndroidViewClient** does not require installation to be used. You only need to clone the repository or download the ZIP source distribution (which you have to unzip for **AndroidViewClient** to work) and set the environment variable `ANDROID_VIEW_CLIENT_HOME` or `PYTHONPATH` to allow the `monkeyrunner` interpreter to find the required modules.
 
 Select the correct implementation
 =================================
