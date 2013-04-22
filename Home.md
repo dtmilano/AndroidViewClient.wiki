@@ -2,6 +2,8 @@ AndroidViewClient
 =================
 **AndroidViewClient** is an extension to [monkeyrunner](http://developer.android.com/tools/help/monkeyrunner_concepts.html) that simplifies test script creation providing higher level operations and the ability of obtaining the tree of Views present at any given moment on the device or emulator screen and perform operations on it.
 
+Test script creation can be even further simplified and automated by using [[Culebra]].
+
 Installation
 ============
 **AndroidViewClient** does not require installation to be used. You only need to clone the repository or download the [ZIP](https://github.com/dtmilano/AndroidViewClient/archive/master.zip) source distribution (which you have to unzip for **AndroidViewClient** to work) and set the environment variable `ANDROID_VIEW_CLIENT_HOME` or `PYTHONPATH` to allow the `monkeyrunner` interpreter to find the required modules.
