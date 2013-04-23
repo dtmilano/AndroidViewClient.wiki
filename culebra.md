@@ -57,6 +57,7 @@ Options:
   -I, --ignore-secure-device
   -F, --force-view-server-use
   -S, --do-not-start-view-server
+  -o, --output=FILE
   -i, --find-views-by-id=BOOL      whether to use findViewById() in script      
   -t, --find-views-with-text=BOOL  whether to use findViewWithText() in script  
   -d, --find-views-with-content-description=BOOL whether to sue findViewWithContentDescription
@@ -71,13 +72,16 @@ Options:
 ## -H | --help
 Prints the help message and command line usage
 
+
 ## -V, --verbose
 Sets the verbose mode for the script.
+
 
 ## -I, --ignore-secure-device
 Ignores that a device is in secured as explained in [secure mode](Secure-mode).
 
 This is useful when used in combination with [LocalViewServer](LocalViewServer).
+
 
 ## -F | --force-view-server-use
 Forces the use of *ViewServer* even if the conditions to use *UiAutomator* are present. These conditions are depicted in [Select the correct implementation](wiki#select-the-correct-implementation).
@@ -85,34 +89,49 @@ Basically, if the device run on *API 16* or greater it can use *UiAutomator*, bu
 
 *ViewServer* is much slower than *UiAutomator*, so it seems there are no reasons to use it when the latter is available. However there is one reason that may have some weight and this is the availability of the same View ID's used in the layouts.
 
+
 ## -S, --do-not-start-view-server
 Avoids starting the *ViewServer* even when it's not present on the device.
 
 This is useful when used in combination with [LocalViewServer](LocalViewServer).
 
+
+## -o | --output=FILE
+Saves the output of this tool to `FILE`.
+`FILE` execute permission is also set when this option is used to be able to run it.
+
+
 ## -i, --find-views-by-id=BOOL
 Whether to use `findViewById()` in the generated script.
+
 
 ## -t, --find-views-with-text=BOOL
 Whether to use `findViewByWithText()` in the generated script.
 
+
 ## -d, --find-views-with-content-description=BOOL
 Whether to sue `findViewWithContentDescription()` in the generated script.
+
 
 ## -r, --use-regexps
 Use regexps in matches. Every time a selection is done it will use a regexp match instead of text.
 
+
 ## -C, --verbose-comments
 Generates verbose comments in the script.
+
 
 ## -U, --unit-test
 Generates unit test script.
 
+
 ## -j, --use-jar=BOOL
 Whether to use the `jar` and appropriate `shebang` to run script.
 
+
 ## -D, --use-dictionary=BOOL
 Use a dictionary to store the Views found.
+
 
 ## -R, --auto-regexps=LIST
 When used in conjunction with `-r` or `--use-regexps` some cases are identified and
@@ -121,6 +140,7 @@ the pattern is automatically replaced by pre-existing patterns.
 The supported pre-existing matches are:
 * **clock**
 Matches clock values (HH:MM) that may appear in some places like the statusbar.
+
 
 ## serialno
 Specifies the serial number of the device to use if the device serial number cannot be determined automatically for some reason or if there are several devices connected.
