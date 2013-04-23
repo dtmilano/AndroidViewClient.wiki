@@ -33,6 +33,11 @@ The device shows several shortcuts, like Email, Camera, Settings, Gallery and th
 
 Source
 ------
+
+> `dump.py` has evolved from this simple script to a full fledged tool that will be soon moved to 
+> the `tools` directory.
+> See the [[dump.py]] for details.
+
 We call this script `dump.py`
 
 ```python
