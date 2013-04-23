@@ -57,6 +57,11 @@ Avoids starting the *ViewServer* even when it's not present on the device.
 
 This is useful when used in combination with [LocalViewServer](LocalViewServer).
 
+
+## -w | --window=WINDOW
+Dumps the content of WINDOW.
+
+
 ## -i | --uniqueIds
 Dumps unique ID's for all the Views. Sometimes Views have no unique ID's or even no ID's at all. This option generates a unique ID for each View and is printed in the dump.
 
