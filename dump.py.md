@@ -31,7 +31,7 @@ For example:
 # Usage
     usage: dump.py [-H|--help] [-V|--verbose] [-I|--ignore-secure-device] 
         [-F|--force-view-server-use] [-S|--do-not-start-view-server]
-        [-i|--uniqueId] [-x|--position] [-d|--content-description]
+        [-w|--window=WINDOW] [-i|--uniqueId] [-x|--position] [-d|--content-description]
         [-c|--center] [serialno]
 
 
