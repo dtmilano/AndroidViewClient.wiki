@@ -18,6 +18,33 @@ this is obtained:
 
 > **System is secure: AVC won't work**
 
+Running TemperatureConverter
+----------------------------
+Running **TemperatureConverter** with **LocalViewServer** will circumvent this restriction, though for this sole application.
+
+In such case you will be able to run:
+
+```
+$ dump.py
+```
+
+and obtain
+
+```
+android.widget.FrameLayout id/no_id/1 
+   android.widget.LinearLayout id/no_id/2 
+      android.widget.FrameLayout id/no_id/3 
+         android.widget.TextView id/no_id/4 TemperatureConverter
+      android.widget.FrameLayout id/no_id/5 
+         android.widget.LinearLayout id/no_id/6 
+            android.widget.TextView id/no_id/7 Enter the temperature to convert
+            android.widget.TextView id/no_id/8 Celsius
+            android.widget.EditText id/no_id/9 
+            android.widget.TextView id/no_id/10 Fahrenheit
+            android.widget.EditText id/no_id/11 
+            android.widget.TextView id/no_id/12 
+```
+
 Repository
 ==========
 [[LocalViewServer]] repository can be found at [https://github.com/dtmilano/ViewServer](https://github.com/dtmilano/ViewServer)
