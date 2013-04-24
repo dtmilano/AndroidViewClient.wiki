@@ -35,7 +35,8 @@ In order to run `dump.py` and any other [AndroidViewClient](https://github.com/d
 
 In the example above `<android-sdk>` represents the path to your Android SDK installation directory.
 
-If [shebang](https://github.com/dtmilano/shebang) is used then it should also be in a directory contained in `PATH`.
+If [[shebang]] is used then it should also be in a directory contained in `PATH`.
+`/usr/bin/env` should be used to locate [[shebang]] as in most cases only absolute paths are allowed by shebang.
 
 ## ANDROID_VIEW_CLIENT_HOME
 `ANDROID_VIEW_CLIENT_HOME` contains the path to the [AndroidViewClient](https://github.com/dtmilano/AndroidViewClient) directory. This is the directory containing `src/` and `bin/`.
