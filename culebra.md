@@ -38,11 +38,20 @@ In the example above `<android-sdk>` represents the path to your Android SDK ins
 If [shebang](https://github.com/dtmilano/shebang) is used then it should also be in a directory contained in `PATH`.
 
 ## ANDROID_VIEW_CLIENT_HOME
-`ANDROID_VIEW_CLIENT_HOME` contains the path to the [AndroidViewClient](https://github.com/dtmilano/AndroidViewClient) directory. This is the directory containing `/src`.
+`ANDROID_VIEW_CLIENT_HOME` contains the path to the [AndroidViewClient](https://github.com/dtmilano/AndroidViewClient) directory. This is the directory containing `src/` and `bin/`.
 
 For example:
 
     export ANDROID_VIEW_CLIENT_HOME=/home/user/workspace/AndroidViewClient/AndroidViewClient
+
+## ANDROID_VIEW_CLIENT_VERSION
+`ANDROID_VIEW_CLIENT_VERSION` contains the version number of the **jar** file that will be loaded as plugin from `$ANDROID_VIEW_CLIENT_HOME/bin` directory.
+This is a string like `2.3.13`.
+
+For example:
+
+    export ANDROID_VIEW_CLIENT_VERSION='2.3.13'
+
 
 ## PYTHONPATH
 `PYTHONPATH` alternatively this variable can be used to locate modules. This is very useful when scripts are run from Eclipse using PyDev.
