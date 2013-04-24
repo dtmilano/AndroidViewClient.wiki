@@ -66,7 +66,7 @@ Options:
   -I, --ignore-secure-device
   -F, --force-view-server-use
   -S, --do-not-start-view-server
-  -o, --output=FILE
+  -o, --output=FILE                output to FILE
   -i, --find-views-by-id=BOOL      whether to use findViewById() in script      
   -t, --find-views-with-text=BOOL  whether to use findViewWithText() in script  
   -d, --find-views-with-content-description=BOOL whether to sue findViewWithContentDescription
