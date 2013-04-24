@@ -1,0 +1,23 @@
+shebang
+=======
+**Shebang** extends the standard shebang line functionality found on Linux, Mac OSX and Windows Cygwin allowing for use cases that would be otherwise impossible.
+
+See the details at https://github.com/dtmilano/shebang
+
+Using shebang with AndroidViewClient scripts
+============================================
+**shebang** can be used to simplify script creation and the way scripts locate [[AndroidViewClient]] modules.
+
+A typical **shebang** for a script would be:
+
+```bash
+#! /usr/bin/env shebang monkeyrunner -plugin $ANDROID_VIEW_CLIENT_HOME/bin/androidviewclient-$ANDROID_VIEW_CLIENT_VERSION.jar @!
+```
+
+This **shebang** line uses:
+* /usr/bin/env to look for `shebang` executable in `PATH`
+* `shebang` to enable the use of shebang line extensions
+* `monkeyrunner` set as the _interpreter_ for the script
+* `$ANDROID_VIEW_CLIENT_HOME` environment variable to locate [[AndroidViewClient]] installation
+* `$ANDROID_VIEW_CLIENT_VERSION` to specify the **jar** version to be used
+* `@!` to mark the end of shebang arguments
