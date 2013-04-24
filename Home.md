@@ -6,7 +6,17 @@ Test script creation can be even further simplified and automated by using [[Cul
 
 Installation
 ============
-**AndroidViewClient** does not require installation to be used. You only need to clone the repository or download the [ZIP](https://github.com/dtmilano/AndroidViewClient/archive/master.zip) source distribution (which you have to unzip for **AndroidViewClient** to work) and set the environment variable `ANDROID_VIEW_CLIENT_HOME` or `PYTHONPATH` to allow the `monkeyrunner` interpreter to find the required modules.
+**AndroidViewClient** does not require installation to be used. Downloading the required components is all you need.
+
+Binary
+------
+Download the binary distribution from [Google Drive](https://docs.google.com/file/d/0B-LQuHEMta7PNVZla1RJMWpqeDg).
+
+This **jar** file can be used with [[shebang]] command lines of adding the `-plugin` command line option to `monkeyrunner`.
+
+Source
+------
+You only need to clone the repository or download the [ZIP](https://github.com/dtmilano/AndroidViewClient/archive/master.zip) source distribution (which you have to unzip for **AndroidViewClient** to work) and set the environment variable `ANDROID_VIEW_CLIENT_HOME` or `PYTHONPATH` to allow the `monkeyrunner` interpreter to find the required modules.
 
 Select the correct implementation
 =================================
