@@ -1,7 +1,7 @@
 UNDER CONSTRUCTION
 
-TemperatureConverter
-====================
+TemperatureConverter sample
+===========================
 [[TemperatureConverter]] is a sample application used to demonstrated several testing techniques and features.
 
 **TemperatureConverterActivity** extends **LocalViewServerActivity** enabling the use of [[AndroidViewClient]], [[Culebra]] and other utilities even on devices with [[Secure mode]] enabled.
