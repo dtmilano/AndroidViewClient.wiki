@@ -21,3 +21,14 @@ This **shebang** line uses:
 * `$ANDROID_VIEW_CLIENT_HOME` environment variable to locate [[AndroidViewClient]] installation
 * `$ANDROID_VIEW_CLIENT_VERSION` to specify the **jar** version to be used
 * `@!` to mark the end of shebang arguments
+
+Imports
+-------
+Using previous **shebang** command line permits to further simplify the imports as showed by this snippet:
+
+```python
+#! /usr/bin/env shebang monkeyrunner -plugin $ANDROID_VIEW_CLIENT_HOME/bin/androidviewclient-$ANDROID_VIEW_CLIENT_VERSION.jar @!
+
+from com.dtmilano.android.viewclient import ViewClient
+...
+```
