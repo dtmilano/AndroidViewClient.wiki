@@ -16,7 +16,7 @@ If secure mode is enabled and you run this command line:
 
 this is obtained:
 
-**    System is secure: AVC won't work**
+> **System is secure: AVC won't work**
 
 Repository
 ==========
