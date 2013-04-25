@@ -1,8 +1,8 @@
 **AndroidViewClient** has two possible back-ends:
-* ViewServer or [[LocalViewServer]]
+* System ViewServer or [[LocalViewServer]]
 * [UiAutomator](http://developer.android.com/tools/help/uiautomator/index.html)
 
-**UiAutomator** works on Android API 16 and higher, so if your device has a previous version your only alternative is **ViewServer**.
+**UiAutomator** works on Android API 16 and higher, so if your device has a previous version your only alternatives are **ViewServer** or [[LocalViewServer]].
 
 System **ViewServer** is started only when the device is not considered secure.
 
