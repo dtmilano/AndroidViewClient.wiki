@@ -1,5 +1,5 @@
 **AndroidViewClient** has two possible back-ends:
-* [[LocalViewServer]]
+* ViewServer or [[LocalViewServer]]
 * [UiAutomator](http://developer.android.com/tools/help/uiautomator/index.html)
 
 **UiAutomator** works on Android API 16 and higher, so if your device has a previous version your only alternative is **ViewServer**.
