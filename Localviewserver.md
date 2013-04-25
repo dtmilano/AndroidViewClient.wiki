@@ -45,6 +45,14 @@ android.widget.FrameLayout id/no_id/1
             android.widget.TextView id/no_id/12 
 ```
 
+monitor
+=======
+When an application supporting **LocalViewServer** is running on the device, `monitor` will be able to obtain the View hierarchy even if the device is in [[secure mode]] and does not support **UiAutomator**.
+
+The following screenshot shows `monitor` displaying the **TemperatureConverterActivity** with **LocalViewServer** enabled.
+
+[[image]]
+
 Repository
 ==========
 [[LocalViewServer]] repository can be found at [https://github.com/dtmilano/ViewServer](https://github.com/dtmilano/ViewServer)
