@@ -28,6 +28,10 @@ For example:
 ## PYTHONPATH
 `PYTHONPATH` alternatively this variable can be used to locate modules. This is very useful when scripts are run from Eclipse using PyDev.
 
+## ANDROID_HOME
+Points to the directory where **Android SDK** is installed.
+This is used by [[AndroidViewClient]] to find some components (i.e. `adb` or `adb.exe`)
+
 # Usage
     usage: dump.py [-H|--help] [-V|--verbose] [-I|--ignore-secure-device] 
         [-F|--force-view-server-use] [-S|--do-not-start-view-server]
