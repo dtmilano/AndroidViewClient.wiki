@@ -61,6 +61,12 @@ and if you receive a message like this
 
 then neither **AndroidViewClient** or `hierarchyviewer` will work unless you follow (at your own risk) some of the instructions mentioned in Resources.
 
+## Monitor
+`monitor` can use **ViewServer** or **UiAutomator** depending on the device.
+
+    $ monitor
+
+If the device does not support **UiAutomator** and is in *secure mode* you will receive an error message indicating the Views couldn't be obtained.
 
 ## Resources
 * [patch the kernel image boot.img](http://discuz-android.blogspot.ca/2010/08/patch-kernel-image-bootimg.html)
