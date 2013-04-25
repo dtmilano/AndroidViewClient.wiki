@@ -32,6 +32,9 @@ For example:
 Points to the directory where **Android SDK** is installed.
 This is used by [[AndroidViewClient]] to find some components (i.e. `adb` or `adb.exe`)
 
+## ANDROID_SERIAL
+Optional variable to specify the serial number of the device or emulator to use.
+
 # Usage
     usage: dump.py [-H|--help] [-V|--verbose] [-I|--ignore-secure-device] 
         [-F|--force-view-server-use] [-S|--do-not-start-view-server]
