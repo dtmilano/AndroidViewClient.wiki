@@ -51,7 +51,7 @@ When an application supporting **LocalViewServer** is running on the device, `mo
 
 The following screenshot shows `monitor` displaying the **TemperatureConverterActivity** with **LocalViewServer** enabled.
 
-[[images/monitor-localviewserver.png|width=300px]]
+[[images/monitor-localviewserver.png|width=600px]]
 
 Repository
 ==========
