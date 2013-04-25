@@ -22,6 +22,8 @@ Running TemperatureConverter
 ----------------------------
 Running **TemperatureConverter** with **LocalViewServer** will circumvent this restriction, though for this sole application.
 
+[[images/temperature-converter.png|width=300px]]
+
 In such case you will be able to run:
 
 ```
