@@ -28,6 +28,7 @@ View [full size image](https://raw.github.com/wiki/dtmilano/AndroidViewClient/im
 
 See also:
 * [[Secure mode]]
+* [[System ViewServer]]
 * [[LocalViewServer]]
 
 Example
