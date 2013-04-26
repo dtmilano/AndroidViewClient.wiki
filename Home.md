@@ -12,7 +12,7 @@ Binary
 ------
 Download the binary distribution from [Google Drive](https://docs.google.com/file/d/0B-LQuHEMta7PNVZla1RJMWpqeDg/edit?usp=sharing).
 
-This **jar** file can be used with [[shebang]] command lines of adding the `-plugin` command line option to `monkeyrunner`.
+This **jar** file can be used with [[shebang]] command line adding the `-plugin` option to `monkeyrunner`.
 
 Source
 ------
