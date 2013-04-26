@@ -16,6 +16,11 @@ Download the binary distribution from [Google Drive](https://docs.google.com/fil
 
 This **jar** file can be used with [[shebang]] command line adding the `-plugin` option to `monkeyrunner`.
 
+Alternatively, if your are suffering an operating system that does not support shebang you can use:
+
+    c:>\path\to\monkeyrunner -plugin \path\to\androidviewclient-2.3.13.jar myscript.py
+
+
 Source
 ------
 You only need to clone the repository or download the [ZIP](https://github.com/dtmilano/AndroidViewClient/archive/master.zip) source distribution (which you have to unzip for **AndroidViewClient** to work) and set the environment variable `ANDROID_VIEW_CLIENT_HOME` or `PYTHONPATH` to allow the `monkeyrunner` interpreter to find the required modules.
