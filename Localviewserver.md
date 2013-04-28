@@ -2,7 +2,7 @@
 
 When a device is in [[secure mode]], system **ViewServer** is not available, so this approach provides an alternative to be able to obtain the View hierarchy used by [[AndroidViewClient]], `hierarchyviewer` and `monitor`.
 
-
+[[images/temperature-converter-properties-android.png|width=600px]]
 
 
 TemperatureConverter sample
