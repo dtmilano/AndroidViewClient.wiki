@@ -19,8 +19,8 @@ A typical **shebang** for a script would be:
 This **shebang** line uses:
 * Absolute path of `shebang` to enable the use of shebang line extensions
 * `monkeyrunner` set as the _interpreter_ for the script
-* `$AVC_HOME` environment variable to locate [[AndroidViewClient]] installation (`AVC_HOME` is used instead of `ANDRODI_VIEW_CLIENT_HOME` to reduce the shebang command line length and prevent reaching Linux maximum length)
-* `$AVC_VERSION` to specify the **jar** version to be used (`AVC_VERSION` is used instead of `ANDRODI_VIEW_CLIENT_VERSION` to reduce the shebang command line length and prevent reaching Linux maximum length)
+* `$AVC_HOME` environment variable to locate [[AndroidViewClient]] installation (`AVC_HOME` is used instead of `ANDRODI_VIEW_CLIENT_HOME` to reduce the shebang command line length and prevent reaching Linux maximum length which is `BINPRM_BUF_SIZE = 128`)
+* `$AVC_VERSION` to specify the **jar** version to be used (`AVC_VERSION` is used instead of `ANDRODI_VIEW_CLIENT_VERSION` to reduce the shebang command line length and prevent reaching Linux maximum length which is `BINPRM_BUF_SIZE = 128`)
 * `@!` to mark the end of shebang arguments
 
 Mac OS X
