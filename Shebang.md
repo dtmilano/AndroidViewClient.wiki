@@ -8,6 +8,23 @@ Using shebang with AndroidViewClient scripts
 ============================================
 **shebang** can be used to simplify script creation and the way scripts locate [[AndroidViewClient]] modules.
 
+Linux
+-----
+A typical **shebang** for a script would be:
+
+```bash
+#! /usr/local/bin/shebang monkeyrunner -plugin $AVC_HOME/bin/androidviewclient-$AVC_VERSION.jar @!
+```
+
+This **shebang** line uses:
+* Absolute path of `shebang` to enable the use of shebang line extensions
+* `monkeyrunner` set as the _interpreter_ for the script
+* `$AVC_HOME` environment variable to locate [[AndroidViewClient]] installation (`AVC_HOME` is used instead of `ANDRODI_VIEW_CLIENT_HOME` to reduce the shebang command line length and prevent reaching Linux maximum length)
+* `$AVC_VERSION` to specify the **jar** version to be used (`AVC_VERSION` is used instead of `ANDRODI_VIEW_CLIENT_VERSION` to reduce the shebang command line length and prevent reaching Linux maximum length)
+* `@!` to mark the end of shebang arguments
+
+Mac OS X
+--------
 A typical **shebang** for a script would be:
 
 ```bash
