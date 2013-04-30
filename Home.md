@@ -14,7 +14,7 @@ Binary
 ------
 Download the binary distribution from [Google Drive](https://docs.google.com/file/d/0B-LQuHEMta7PNVZla1RJMWpqeDg/edit?usp=sharing).
 
-This **jar** file can be used with [[shebang]](Shebang#using-shebang-with-androidviewclient-scripts) command line adding the `-plugin` option to `monkeyrunner`.
+This **jar** file can be used with [[shebang]] command line adding the `-plugin` option to `monkeyrunner`.
 
 Alternatively, if your are suffering an operating system that does not support shebang you can use:
 
