@@ -25,6 +25,8 @@ Source
 ------
 You only need to clone the repository or download the [ZIP](https://github.com/dtmilano/AndroidViewClient/archive/master.zip) source distribution (which you have to unzip for **AndroidViewClient** to work) and set the environment variable `ANDROID_VIEW_CLIENT_HOME` or `PYTHONPATH` to allow the `monkeyrunner` interpreter to find the required modules.
 
+You may also need to set `ANDROID_HOME` environment variable to locate Android SDK installation and tools.
+
 Select the correct implementation
 =================================
 Depending on various conditions some implementation may be the correct for your case.
