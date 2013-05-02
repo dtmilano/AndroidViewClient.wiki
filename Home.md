@@ -12,13 +12,42 @@ Installation
 
 Binary
 ------
-Download the binary distribution from [Google Drive](https://docs.google.com/file/d/0B-LQuHEMta7PNVZla1RJMWpqeDg/edit?usp=sharing).
+Download the binary distribution from [Google Drive](https://docs.google.com/file/d/0B-LQuHEMta7PdDI4V0h3ajJvV0k/edit?usp=sharing) (latest version is 2.3.15).
 
+### Tools
+This binary jar distribution includes the tools and a runner. This greatly simplifies the process of using [[AndroidViewClient]].
+
+These tools can be run using java.
+
+```
+$ java -jar androidviewclient-2.3.15.jar
+usage: java -jar androidviewclient.jar COMMAND [OPTION]... [ARGS]...
+
+Commands:
+  dump
+  culebra
+```
+
+#### dump
+
+    $ java -jar androidviewclient-2.3.15.jar dump
+
+#### culebra
+
+    $ java -jar androidviewclient-2.3.15.jar culebra
+
+### Plugin
 This **jar** file can be used with [[shebang]] command line adding the `-plugin` option to `monkeyrunner`.
+For example:
+
+    #! /usr/local/bin/shebang monkeyrunner -plugin $AVC_HOME/bin/androidviewclient-$AVC_VERSION.jar @!
+
+Check the [[shebang]] page to see all the details for different platforms and OSs.
 
 Alternatively, if your are suffering an operating system that does not support shebang you can use:
 
-    c:>\path\to\monkeyrunner -plugin \path\to\androidviewclient-2.3.13.jar myscript.py
+    c:>\path\to\monkeyrunner -plugin \path\to\androidviewclient-2.3.15.jar myscript.py
+
 
 
 Source
