@@ -12,7 +12,7 @@ Installation
 
 Binary
 ------
-Download the binary distribution from [Google Drive](https://docs.google.com/file/d/0B-LQuHEMta7PdDI4V0h3ajJvV0k/edit?usp=sharing) (latest version is 2.3.15).
+Download the binary distribution from [Google Drive](https://docs.google.com/file/d/0B-LQuHEMta7PNno1WmpXVXZyYTA/edit?usp=sharing) (latest version is 2.3.16).
 
 ### Tools
 This binary jar distribution includes the tools and a runner. This greatly simplifies the process of using [[AndroidViewClient]].
@@ -20,7 +20,7 @@ This binary jar distribution includes the tools and a runner. This greatly simpl
 These tools can be run using java.
 
 ```
-$ java -jar androidviewclient-2.3.15.jar
+$ java -jar androidviewclient-2.3.16.jar
 usage: java -jar androidviewclient.jar COMMAND [OPTION]... [ARGS]...
 
 Commands:
@@ -30,11 +30,11 @@ Commands:
 
 #### dump
 
-    $ java -jar androidviewclient-2.3.15.jar dump
+    $ java -jar androidviewclient-2.3.16.jar dump
 
 #### culebra
 
-    $ java -jar androidviewclient-2.3.15.jar culebra
+    $ java -jar androidviewclient-2.3.16.jar culebra
 
 ### Plugin
 This **jar** file can be used with [[shebang]] command line adding the `-plugin` option to `monkeyrunner`.
