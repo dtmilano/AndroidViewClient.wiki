@@ -10,7 +10,7 @@ Installation
 ============
 **AndroidViewClient** does not require installation to be used. Downloading the required components is all you need.
 
-> **IMPORTANT**: AndroidViewClient and monkeyrunner are self contained tool so there is no need to download and install additional versions of python, jython or other components
+> **IMPORTANT**: AndroidViewClient and monkeyrunner are self contained tools so there is no need to download and install additional versions of python, jython or other components
 
 Binary
 ------
