@@ -56,6 +56,59 @@ You only need to clone the repository or download the [ZIP](https://github.com/d
 
 You may also need to set `ANDROID_HOME` environment variable to locate Android SDK installation and tools.
 
+Verifying environment setup
+===========================
+Before you begin, you can verify that your environment has been correctly setup after following the steps mentioned in [[#Installation]].
+
+There is a simple script in examples that would help you do this verification.
+
+    $ cd /path/to/androidviewclient
+    $ cd AndroidViewClient
+    $ cd examples
+    $ monkeyrunner check-import.py
+
+if everything is fine, you will receive
+
+```
+sys.path= ['/opt/android-sdk/tools/lib/monkeyrunner.jar', '/home/user/tmp/test/AndroidViewClient-master/AndroidViewClient/examples', '/opt/android-sdk-linux/tools/lib/Lib', '/opt/android-sdk-linux/tools/lib/jython-standalone-2.5.3.jar/Lib', '__classpath__', '__pyclasspath__/', '/home/user/tmp/test/AndroidViewClient-master/AndroidViewClient/src']
+OK
+```
+
+however, if something went wrong you will receive the corresponding exception
+
+```
+130607 12:00:39.199:S [main] [com.android.monkeyrunner.MonkeyRunnerOptions] Script terminated due to an exception
+130607 12:00:39.199:S [main] [com.android.monkeyrunner.MonkeyRunnerOptions]Traceback (most recent call last):
+  File "/home/user/tmp/test/AndroidViewClient-master/AndroidViewClient/examples/check-import.py", line 25, in <module>
+    import com.dtmilano
+ImportError: No module named dtmilano
+
+```
+
+this is due to the fact that `monkeyrunner` was not able to find the requested modules. To solve the problem you must set `ANDROID_VIEW_CLIENT_HOME` environment variable pointing to the directory containing the modules.
+
+    $ export ANDROID_VIEW_CLIENT=/path/to/androidviewclient/AndroidViewClient
+
+Also, as a quick check of having the right directory set in `ANDROID_VIEW_CLIENT` you can do
+
+    $ cd $ANDROID_VIEW_CLIENT
+    $ ls -l
+
+and the directories and files in the folder should be similar to
+
+```
+total 40
+-rw-rw-r-- 1 user group 1994 Jun  5 13:51 build.xml
+drwxrwxr-x 2 user group 4096 Jun  5 13:51 doc
+drwxrwxr-x 2 user group 4096 Jun  7 11:50 examples
+-rw-rw-r-- 1 user group  206 Jun  5 13:51 project.properties
+drwxrwxr-x 3 user group 4096 Jun  5 13:51 src
+drwxrwxr-x 3 user group 4096 Jun  5 13:51 tests
+drwxrwxr-x 2 user group 4096 Jun  5 13:51 tools
+drwxrwxr-x 2 user group 4096 Jun  5 13:51 uml
+-rw-rw-r-- 1 user group 4416 Jun  5 13:51 viewclient.epydoc
+```
+
 Select the correct implementation
 =================================
 Depending on various conditions some implementation may be the correct for your case.
