@@ -111,6 +111,12 @@ drwxrwxr-x 2 user group 4096 Jun  5 13:51 uml
 -rw-rw-r-- 1 user group 4416 Jun  5 13:51 viewclient.epydoc
 ```
 
+Alternatively, you can set `PYTHONPATH` environment variable instead of `ANDROID_VIEW_CLIENT_HOME`. The only advantage in using this is that Eclipse and PyDev set this variable automatically from your project configuration. so if you are running scripts from the IDE there are no extra steps.
+
+However, if you are running scripts from the command line you can still use this variable. The only thing you should take into account is that now the `/src` directory must be part of the variable
+
+    $ export PYTHONPATH=/path/to/androidviewclient/AndroidViewClient/src
+
 Select the correct implementation
 =================================
 Depending on various conditions some implementation may be the correct for your case.
