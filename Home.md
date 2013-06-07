@@ -58,6 +58,16 @@ You only need to clone the repository or download the [ZIP](https://github.com/d
 
 You may also need to set `ANDROID_HOME` environment variable to locate Android SDK installation and tools.
 
+### Building androidviewclient library
+Once you have the source downloaded you may want to create the `androidviewclient` library yourself, the one that is mentioned in _**Installation - Binary**_.
+
+    $ cd /path/to/androidviewclient
+    $ cd AndroidViewClient
+    $ ant
+
+You will find the library in the `bin` directory.
+
+
 Verifying environment setup
 ===========================
 Before you begin, you can verify that your environment has been correctly setup after following the steps mentioned in _**Installation**_.
