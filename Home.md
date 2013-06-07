@@ -58,7 +58,7 @@ You may also need to set `ANDROID_HOME` environment variable to locate Android S
 
 Verifying environment setup
 ===========================
-Before you begin, you can verify that your environment has been correctly setup after following the steps mentioned in [[#Installation]].
+Before you begin, you can verify that your environment has been correctly setup after following the steps mentioned in _**Installation**_.
 
 There is a simple script in examples that would help you do this verification.
 
