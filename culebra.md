@@ -224,8 +224,7 @@ It's not possible to determine the serial number for the emulator and thus the w
 ### Executing the generated script
 If we save the generated script we can execute it at a later time.
 
-    $ culebra -i false -d true -r -j true > example1.py
-    $ chmod +x example1.py
+    $ culebra -i false -d true -r -j true -o example1.py
 
 Now, when we execute the script, and the device contains the same screen, that is the same Views (strictly speaking Views with the same **content description** as before as we are not imposing any other rules in this simple example) the script will exit with no errors
  
