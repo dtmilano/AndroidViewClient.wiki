@@ -14,15 +14,17 @@ Installation
 
 Binary
 ------
-Download the binary distribution from [Google Drive](https://docs.google.com/file/d/0B-LQuHEMta7PNno1WmpXVXZyYTA/edit?usp=sharing) (latest version is 2.3.16).
+Download the binary distribution from [Google Drive](https://drive.google.com/folderview?id=0B-LQuHEMta7PVTZwTENTRjdwVVE&usp=sharing) (latest version is 2.3.24).
 
 ### Tools
 This binary jar distribution includes the tools and a runner. This greatly simplifies the process of using [[AndroidViewClient]].
 
 These tools can be run using java.
 
+> **NOTE:** Replace `<version>` by the actual version number (i.e. `2.3.24`) in next commands
+
 ```
-$ java -jar androidviewclient-2.3.16.jar
+$ java -jar androidviewclient-<version>.jar
 usage: java -jar androidviewclient.jar COMMAND [OPTION]... [ARGS]...
 
 Commands:
@@ -32,11 +34,11 @@ Commands:
 
 #### dump
 
-    $ java -jar androidviewclient-2.3.16.jar dump
+    $ java -jar androidviewclient-<version>.jar dump
 
 #### culebra
 
-    $ java -jar androidviewclient-2.3.16.jar culebra
+    $ java -jar androidviewclient-<version>.jar culebra
 
 ### Plugin
 This **jar** file can be used with [[shebang]] command line adding the `-plugin` option to `monkeyrunner`.
@@ -46,9 +48,9 @@ For example:
 
 Check the [[shebang]] page to see all the details for different platforms and OSs.
 
-Alternatively, if your are suffering an operating system that does not support shebang you can use:
+Alternatively, if your are _suffering_ an operating system that does not support shebang you can use:
 
-    c:>\path\to\monkeyrunner -plugin \path\to\androidviewclient-2.3.15.jar myscript.py
+    c:>\path\to\monkeyrunner -plugin \path\to\androidviewclient-<version>.jar myscript.py
 
 
 
