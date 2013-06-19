@@ -40,6 +40,12 @@ Commands:
 
     $ java -jar androidviewclient-<version>.jar culebra
 
+If you receive
+
+> ERROR: monkeyrunner was not found and Windows 7 does not support shebang in scripts. Aborting.
+
+it may be due to `monkeyrunner` not found in PATH.
+
 ### Plugin
 This **jar** file can be used with [[shebang]] command line adding the `-plugin` option to `monkeyrunner`.
 For example:
