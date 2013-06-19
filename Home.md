@@ -70,6 +70,10 @@ Once you have the source downloaded you may want to create the `androidviewclien
 You will find the library in the `bin` directory.
 
 
+Documentation
+-------------
+Documentation can also be downloaded from [Google Drive](https://drive.google.com/folderview?id=0B-LQuHEMta7PUHgwR0xseDRKYVU&usp=sharing).
+
 Verifying environment setup
 ===========================
 Before you begin, you can verify that your environment has been correctly setup after following the steps mentioned in _**Installation**_.
