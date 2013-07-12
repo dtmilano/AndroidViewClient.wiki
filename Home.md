@@ -14,7 +14,9 @@ Installation
 
 Binary
 ------
-Download the binary distribution from [Google Drive](https://drive.google.com/folderview?id=0B-LQuHEMta7PVTZwTENTRjdwVVE&usp=sharing) (latest version is 2.3.24).
+Download the binary distribution from [**Github releases**](https://github.com/dtmilano/AndroidViewClient/releases).
+
+> Previous versions were available through [Google Drive](https://drive.google.com/folderview?id=0B-LQuHEMta7PVTZwTENTRjdwVVE&usp=sharing).
 
 ### Tools
 This binary jar distribution includes the tools and a runner. This greatly simplifies the process of using [[AndroidViewClient]].
