@@ -115,11 +115,11 @@ ImportError: No module named dtmilano
 
 this is due to the fact that `monkeyrunner` was not able to find the requested modules. To solve the problem you must set `ANDROID_VIEW_CLIENT_HOME` environment variable pointing to the directory containing the modules.
 
-    $ export ANDROID_VIEW_CLIENT=/path/to/androidviewclient/AndroidViewClient
+    $ export ANDROID_VIEW_CLIENT_HOME=/path/to/androidviewclient/AndroidViewClient
 
-Also, as a quick check of having the right directory set in `ANDROID_VIEW_CLIENT` you can do
+Also, as a quick check of having the right directory set in `ANDROID_VIEW_CLIENT_HOME` you can do
 
-    $ cd $ANDROID_VIEW_CLIENT
+    $ cd $ANDROID_VIEW_CLIENT_HOME
     $ ls -l
 
 and the directories and files in the folder should be similar to
