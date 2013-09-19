@@ -93,7 +93,7 @@ There is a simple script in examples that would help you do this verification.
     $ cd /path/to/androidviewclient
     $ cd AndroidViewClient
     $ cd examples
-    $ monkeyrunner check-import.py
+    $ monkeyrunner check-import.py --debug
 
 if everything is fine, you will receive
 
