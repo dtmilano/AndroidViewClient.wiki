@@ -8,7 +8,23 @@ Test script creation can be even further simplified and automated by using [[Cul
 
 Installation
 ============
-**AndroidViewClient** does not require installation to be used. Downloading the required components is all you need.
+
+Using easy_install
+------------------
+There are a lot of ways of installing or upgrading **AndroidViewClient** but this is perhaps the easiest one, no wonder why the command name just mentions it.
+
+If you don't have `easy_install` installed install the package `python-setuptools`.
+
+Then
+
+```
+$ sudo easy_install --upgrade androidviewclient
+```
+
+Alternative methods
+-------------------
+
+Strictly speaking, **AndroidViewClient** does not require installation to be used. Downloading the required components is all you need.
 
 > **IMPORTANT**: ~~AndroidViewClient and monkeyrunner are self contained tools so there is no need to download and install additional versions of python, jython or other components~~
 
