@@ -1,2 +1,2 @@
 # Sidebar
-[[ images/no-more-monkey.png|width=180px ]]
+<div align="center">[[images/no-more-monkey.png|width=180px]]</div>
