@@ -1,2 +1,2 @@
 # Sidebar
-[[images/no-more-monkey.png|width=180px]]
+[[ images/no-more-monkey.png|width=180px ]]
