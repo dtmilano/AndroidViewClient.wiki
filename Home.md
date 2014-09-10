@@ -21,6 +21,9 @@ Then
 $ sudo easy_install --upgrade androidviewclient
 ```
 
+### Microsoft Windows
+If you are using Microsoft Windows you may find this discussion about setuptools helpful of interesting: [how to use python's easy install on windows](http://stackoverflow.com/questions/4016151/how-to-use-pythons-easy-install-on-windows-its-not-so-easy)
+
 Alternative methods
 -------------------
 
