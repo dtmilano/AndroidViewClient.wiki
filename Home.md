@@ -16,10 +16,7 @@ Using easy_install
 ------------------
 There are a lot of ways of installing or upgrading **AndroidViewClient** but this is perhaps the easiest one, no wonder why the command name just mentions it.
 
-
-***
-**INFORMATION**: This is the preferred installation method
-***
+> **INFORMATION**: This is the preferred installation method
 
 If you don't have `easy_install` installed install the package `python-setuptools`
 
