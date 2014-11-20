@@ -198,7 +198,7 @@ See also:
 Example
 =======
 This is just an illustrative quick example of **AndoidViewClient** capabilities.
-The complete set of examples can be found [here](https://github.com/dtmilano/AndroidViewClient/tree/master/AndroidViewClient/examples).
+The complete set of examples can be found [here](https://github.com/dtmilano/AndroidViewClient/tree/master/examples).
 
 Device
 ------
