@@ -270,3 +270,6 @@ produces:
                      com.android.launcher2.LauncherAppWidgetHostView NO_ID None
                         android.widget.LinearLayout id/0x7f080167 None
       ...
+
+License
+=======
