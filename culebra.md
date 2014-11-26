@@ -67,21 +67,38 @@ For example:
 usage: culebra [OPTION]... [serialno]
 
 Options:
-  -H, --help                       prints this help                             
-  -V, --verbose
+  -H, --help                       prints this help
+  -V, --verbose                    verbose comments
+  -v, --version                    prints version number and exists
   -I, --ignore-secure-device
+  -E, --ignore-version-check       ignores ADB version check
   -F, --force-view-server-use
   -S, --do-not-start-view-server
-  -o, --output=FILE                output to FILE
-  -i, --find-views-by-id=BOOL      whether to use findViewById() in script      
-  -t, --find-views-with-text=BOOL  whether to use findViewWithText() in script  
-  -d, --find-views-with-content-description=BOOL whether to sue findViewWithContentDescription
-  -r, --use-regexps                use regexps in matches                       
+  -k, --do-not-ignore-uiautomator-killed don't ignore UiAutomator killed
+  -w, --window=WINDOW              use WINDOW content (default: -1, all windows)
+  -i, --find-views-by-id=BOOL      whether to use findViewById() in script
+  -t, --find-views-with-text=BOOL  whether to use findViewWithText() in script
+  -d, --find-views-with-content-description=BOOL whether to use findViewWithContentDescription
+  -r, --use-regexps                use regexps in matches
   -C, --verbose-comments
-  -U, --unit-test                  generates unit test script                   
-  -j, --use-jar=BOOL               use jar and appropriate shebang to run script
-  -D, --use-dictionary=BOOL        use a dictionary to store the Views found    
-  -R, --auto-regexps=LIST          auto regexps (i.e. clock) 
+  -U, --unit-test-class            generates unit test class and script
+  -M, --unit-test-method=NAME      generates unit test method. Can be used with or without -U
+  -j, --use-jar=BOOL               use jar and appropriate shebang to run script (deprecated)
+  -D, --use-dictionary=BOOL        use a dictionary to store the Views found
+  -K, --dictionary-keys-from=VALUE dictionary keys from: id, text, content-description
+  -R, --auto-regexps=LIST          auto regexps (i.e. clock), implies -r. help list options
+  -a, --start-activity=COMPONENT   starts Activity before dump
+  -o, --output=FILENAME            output filename
+  -A, --interactive                interactive
+  -p, --prepend-to-sys-path        prepend environment variables values to sys.path
+  -f, --save-screenshot=FILENAME   save screenshot to file
+  -W, --save-view-screenshots=DIR  save View screenshots to files in directory
+  -G, --gui                        presents the GUI (EXPERIMENTAL)
+  -u, --do-not-verify-initial-screen-dump do not verify initial screen dump state
+  -P, --scale=FLOAT                scale percentage (i.e. 0.5)
+  -O, --orientation-locked         orientation locked in generated test
+  -s, --serialno=LIST              device serial number (can be more than 1)
+  -m, --multi-device               enables multi-device test generation 
 ```
 
 ## -H | --help
