@@ -1,7 +1,7 @@
 **Culebra** helps you create **AndroidViewClient** scripts generating a working template that can be
 modified to suit more specific needs.
 
-Also **Culebra** with its **user friendly GUI** is a very powerful tool for generating ready-to-execute scripts for BlackBox testing. The GUI has too many features that help testers and developers in manipulating their devices or test-agents by just using a (mouse & a keyboard) while creating ready-to-execute script in the background and save it to a python file. 
+Also **Culebra** with its **user friendly GUI** is a very powerful tool for generating ready-to-execute scripts for [Black box testing](http://en.wikipedia.org/wiki/Black-box_testing). The GUI has too many features that help testers and developers in manipulating their devices or test-agents by just using a (mouse & a keyboard) while creating ready-to-execute script in the background and save it to a python file. 
 
   [[images/culebra-gui.png]]
 
