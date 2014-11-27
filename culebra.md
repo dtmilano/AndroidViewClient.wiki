@@ -5,9 +5,7 @@ Also **Culebra** with its **user friendly GUI** is a very powerful tool for gene
 
 <div style="text-align:left">
 <img src="images/culebra-gui.png">
-</div>
-
-It's really beneficial here to mention that, even testers with zero-knowledge in scripting can use the tool to record their test cases to script files and re-run them easily on the test agents without any issues. Simply because they don't really need to edit, change or even know what's in those files.
+</div> It's really beneficial here to mention that, even testers with zero-knowledge in scripting can use the tool to record their test cases to script files and re-run them easily on the test agents without any issues. Simply because they don't really need to edit, change or even know what's in those files.
 
 The generated script files are just ready for execution! after recording. 
 ```
