@@ -63,16 +63,16 @@ Strictly speaking, **AndroidViewClient** does not require installation to be use
 
 Binary
 ------
-Download the binary distribution from [**Github releases**](https://github.com/dtmilano/AndroidViewClient/releases).
+~~Download the binary distribution from [**Github releases**](https://github.com/dtmilano/AndroidViewClient/releases).~~
 
 > Previous versions were available through [Google Drive](https://drive.google.com/folderview?id=0B-LQuHEMta7PVTZwTENTRjdwVVE&usp=sharing).
 
 ### Tools
-This binary jar distribution includes the tools and a runner. This greatly simplifies the process of using [[AndroidViewClient]].
+~~This binary jar distribution includes the tools and a runner. This greatly simplifies the process of using [[AndroidViewClient]].~~
 
-These tools can be run using java.
+~~These tools can be run using java.~~
 
-> **NOTE:** Replace `<version>` by the actual version number (i.e. `2.3.24`) in next commands
+> ~~**NOTE:** Replace `<version>` by the actual version number (i.e. `2.3.24`) in next commands~~
 
 ```
 $ java -jar androidviewclient-<version>.jar
