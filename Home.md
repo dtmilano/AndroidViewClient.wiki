@@ -18,6 +18,7 @@ There are a lot of ways of installing or upgrading **AndroidViewClient** but thi
 
 > **INFORMATION**: This is the preferred installation method
 
+This method install the latest release version of **AndroidViewClient**.
 If you don't have `easy_install` installed install the package `python-setuptools`
 
 ```
@@ -43,7 +44,7 @@ When installing the tool for the first time run the following commands respectiv
 2. sudo apt-get install git
 3. sudo pip install git+https://github.com/dtmilano/AndroidViewClient.git
 
-Please note that, using pip method will install the tool on your machine including the most up-to-date patches.
+Please note that, using pip method will install the development version on your machine. This *cutting edge* version includes the most up-to-date patches and it's usually not as stable as the release.
 
 ### Microsoft Windows
 If you are using Microsoft Windows you may find this discussion about `setuptools` helpful and interesting: [how to use python's easy install on windows](http://stackoverflow.com/questions/4016151/how-to-use-pythons-easy-install-on-windows-its-not-so-easy)
