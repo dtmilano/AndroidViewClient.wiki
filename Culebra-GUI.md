@@ -14,4 +14,3 @@ Below is a simple way of how to lunch the GUI of the tool. After adb connect the
 
 You should see something similar to the following snapshot:
 
-![](https://www.dropbox.com/s/61o0mig1k044s1l/Culebra_1.png?dl=0)
