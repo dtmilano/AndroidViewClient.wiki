@@ -9,3 +9,6 @@ It's really beneficial here to mention that, even users with a zero-knowledge in
 The generated script files are just ready for execution! after recording.
 
 # Usage
+
+Below is a simple example of using the tool with it's GUI. More examples will be added later on:
+
