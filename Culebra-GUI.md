@@ -30,4 +30,4 @@ This is basically the very simple way of launching the GUI of Culebra. However, 
 
 The main idea of the GUI is to give users (like, testers and developers) the power and flexibility of controlling any android-based device (such as, smartphones, tablets, TVs, etc..) using only a standard mouse and a keyboard. At the same time while controlling the targeted device it generates a python script file that includes every step has been performed by the user. The output file is considered as test case that is ready to be executed from the command line.
 
-All android touch screen gestures that users use on daily basis can be done through this powerful tool
+First, to enable the unit test  
