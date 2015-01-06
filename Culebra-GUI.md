@@ -30,4 +30,21 @@ This is basically the very simple way of launching the GUI of Culebra. However, 
 
 The main idea of the GUI is to give users (like, testers and developers) the power and flexibility of controlling any android-based device (such as, smartphones, tablets, TVs, etc..) using only a standard mouse and a keyboard. At the same time while controlling the targeted device it generates a python script file that includes every step has been performed by the user. The output file is considered as test case that is ready to be executed from the command line.
 
-First, to enable the unit test  
+First, in order to enable the unit test generation with the GUI use the following command:
+
+`culebra -UG`
+
+Please note that the GUI is only available when the unit test is enabled. the -U will generate a unit test class and script and display it on the screen.
+
+now in order to save the script to a file, you need to add -o and the name of the test case, like:
+
+culebra --scale=0.5 -UG -o myTestCase.py
+
+In the output file, there will be two kind of scripts. The steps that have been performed by the user and the dump view of each state. When running the file it will repeat the steps and verify the screen state after dump.
+
+if you don't want the script to verify the screen state then ass -u to the command line:
+
+culebra --scale=0.5 -uUG -o myTestCase.py
+ 
+
+
