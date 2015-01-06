@@ -25,3 +25,5 @@ Please not that the scaling value can be any number between 0-1. However, from e
 This is basically the very simple way of launching the GUI of Culebra. However, there are a lot of other features available to users to take advantage of that can be displayed by simply typing in Terminal the following:
 
 `culebra --help`
+
+# In-depth Usage 
