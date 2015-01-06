@@ -38,13 +38,11 @@ Please note that the GUI is only available when the unit test is enabled. the -U
 
 now in order to save the script to a file, you need to add -o and the name of the test case, like:
 
-culebra --scale=0.5 -UG -o myTestCase.py
+`culebra --scale=0.5 -UG -o myTestCase.py`
 
 In the output file, there will be two kind of scripts. The steps that have been performed by the user and the dump view of each state. When running the file it will repeat the steps and verify the screen state after dump.
 
 if you don't want the script to verify the screen state then ass -u to the command line:
 
-culebra --scale=0.5 -uUG -o myTestCase.py
+`culebra --scale=0.5 -uUG -o myTestCase.py`
  
-
-
