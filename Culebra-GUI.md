@@ -10,5 +10,7 @@ The generated script files are just ready for execution! after recording.
 
 # Usage
 
-Below is a simple example of using the tool with it's GUI. More examples will be added later on:
+Below is a simple way of how to lunch the GUI of the tool. After connecting the the agent/device use the following command line in the terminal:
+
+
 
