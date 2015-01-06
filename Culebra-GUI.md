@@ -10,7 +10,16 @@ The generated script files are just ready for execution! after recording.
 
 Below is a simple way of how to lunch the GUI of the tool. After adb connect the the test agent/device run the following command line in the terminal:
 
-`$ culebra -UG`
+`culebra -UG`
 
 You should see something similar to the following snapshot:
 
+  [[images/culebra-gui.png]]
+
+In case the window is a bit large or larger than the screen then use the scaling option -which is set to 1 by default- to make it fit into your screen. Again from the command line run the following command:
+
+`culebra --scale=0.5 -UG`
+
+This is basically the very simple way of launching the GUI of Culebra. However, there are a lot of other features available to users to take advantage of that can be displayed by simply typing in Terminal the following:
+
+`culebra --help`
