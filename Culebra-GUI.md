@@ -42,7 +42,7 @@ now in order to save the script to a file, you need to add -o and the name of th
 
 In the output file, there will be two kind of scripts. The steps that have been performed by the user and the dump view of each state. When running the file it will repeat the steps and verify the screen state after dump.
 
-if you don't want the script to verify the screen state then ass -u to the command line:
+if you don't want the script to verify the screen state then add -u to the command line:
 
 `culebra --scale=0.5 -uUG -o myTestCase.py`
  
