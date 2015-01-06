@@ -13,3 +13,4 @@ Below is a simple way of how to lunch the GUI of the tool. After adb connect the
 `$ culebra -UG`
 
 You should see something similar to the following snapshot:
+
