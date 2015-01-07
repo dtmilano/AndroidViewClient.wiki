@@ -46,7 +46,7 @@ if you don't want the script to verify the screen state then add -u to the comma
 
 `culebra --scale=0.5 -uUG -o myTestCase.py`
  
-* On of the important features that all users would use is logging the actions. To enable it add the -L option to the command line as shown below,
+* One of the important features that all users would use is logging the actions. To enable it add the -L option to the command line as shown below,
 
 To show the logging info on the terminal then run this command:
 `culebra --scale=0.5 -L -uUG`
