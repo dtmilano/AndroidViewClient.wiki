@@ -36,7 +36,7 @@ First, in order to enable the unit test generation with the GUI use the followin
 
 Please note that the GUI is only available when the unit test is enabled. the -U will generate a unit test class and script and display it on the screen.
 
-now in order to save the script to a file, you need to add -o and the name of the test case, like:
+Second, to be able to save the script to a file add the -o option and the name of the file that you want the script to save into, like:
 
 `culebra --scale=0.5 -UG -o myTestCase.py`
 
@@ -46,3 +46,10 @@ if you don't want the script to verify the screen state then add -u to the comma
 
 `culebra --scale=0.5 -uUG -o myTestCase.py`
  
+* On of the important features that all users would use is logging the actions. To enable it add the -L option to the command line as shown below,
+
+To show the logging info on the terminal then run this command:
+`culebra --scale=0.5 -L -uUG`
+
+But in order to save the logging actions to the file along with the script then run the follow:
+`culebra --scale=0.5 -L -uUG -o myTestCase.py`
