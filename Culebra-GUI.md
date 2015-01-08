@@ -55,3 +55,12 @@ To show the logging info on the terminal then run this command:
 But in order to save the logging actions to the file along with the script then run the follow:
 
 `culebra --scale=0.5 -L -uUG -o myTestCase.py`
+
+* The orientation (Portrait/Landscape) is locked by default to the portrait mode. To unlock it add -O to the command line:
+
+`culebra --scale=0.5 -O -uUG`
+
+By unlocking the orientation, the window which displays the current snapshot of the test device will change if the orientation of the device has changed.
+
+To understand this feature, try to start your test with a portrait mode for instance then rotate the device and press F5 to refresh the snapshot which is displayed in the window on your computer. The window will change from portrait to a landscape mode to fit in the actual device new orientation.
+
