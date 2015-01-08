@@ -12,7 +12,7 @@ The generated script files are just ready for execution! after recording.
 
 Below is a simple way of how to lunch the GUI of the tool. After adb connect the the test agent/device run the following command line in the terminal:
 
-`culebra -UG`
+**`culebra -UG`**
 
 You should get a window that looks similar to the following:
 
