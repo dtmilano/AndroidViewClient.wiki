@@ -6,6 +6,8 @@ It's really beneficial here to mention that, even users with a zero-knowledge in
 
 The generated script files are just ready for execution! after recording.
 
+> AndroidViewClient GUI
+
 # Usage
 
 Below is a simple way of how to lunch the GUI of the tool. After adb connect the the test agent/device run the following command line in the terminal:
