@@ -54,6 +54,8 @@ To show the logging info on the terminal then run this command:
 
 **`culebra --scale=0.5 -L -uUG`**
 
+Please note that the actions also will appear in the log file whenever you use adb logcat.
+
 But in order to save the logging actions to the file along with the script then run the follow:
 
 **`culebra --scale=0.5 -L -uUG -o myTestCase.py`**
