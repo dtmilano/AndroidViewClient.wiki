@@ -54,7 +54,7 @@ To show the logging info on the terminal then run this command:
 
 **`culebra --scale=0.5 -L -uUG`**
 
-Please note that the actions also will appear in the log file whenever you use adb logcat.
+Please note that the actions also will be included in the `adb logcat` command output.
 
 But in order to save the logging actions to the file along with the script then run the follow:
 
@@ -67,4 +67,3 @@ But in order to save the logging actions to the file along with the script then 
 By unlocking the orientation, the window which displays the current snapshot of the test device will change if the orientation of the device has changed.
 
 To understand this feature, try to start your test with a portrait mode for instance then rotate the device and press F5 to refresh the snapshot which is displayed in the window on your computer. The window will change from portrait to a landscape mode to fit in the actual device new orientation.
-
