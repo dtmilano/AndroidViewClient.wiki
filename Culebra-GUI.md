@@ -36,7 +36,7 @@ The main idea of the GUI is to give users (like, testers and developers) the pow
 
 **`culebra -UG`**
 
-Please note that the GUI is only available when the unit test is enabled. the -U will generate a unit test class and script and display it on the screen.
+The -U will generate a unit test class and script and display it on the screen.
 
 * Second, to be able to save the script to a file add the -o option and the name of the file that you want the script to save into, like:
 
