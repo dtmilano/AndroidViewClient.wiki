@@ -42,31 +42,18 @@ Some time ago, I wrote an article about [visual image comparison in monkeyrunner
 
 
 # Environment
-In order to run `dump.py` and any other [AndroidViewClient](https://github.com/dtmilano/AndroidViewClient) script some environment variables should be provided containing the right values that allow the script to find other components.
+In order to run `culebra` and any other [AndroidViewClient](https://github.com/dtmilano/AndroidViewClient) script some environment variables should be provided containing the right values that allow the script to find other components.
 
 ## PATH
-`PATH` should contain the `<android-sdk>/tools` and `<android-sdk>/platform-tools` directories.
-
-In the example above `<android-sdk>` represents the path to your Android SDK installation directory.
-
-If [[shebang]] is used then it should also be in a directory contained in `PATH`.
-`/usr/bin/env` should be used to locate [[shebang]] as in most cases only absolute paths are allowed by shebang.
+You need `python` and [AndroidViewClient] tools in the path.
+If you installed AndroidViewClient using `easy_install` or `pip` everything has been done for you.
 
 ## ANDROID_VIEW_CLIENT_HOME
-`ANDROID_VIEW_CLIENT_HOME` contains the path to the [AndroidViewClient](https://github.com/dtmilano/AndroidViewClient) directory. This is the directory containing `src/` and `bin/`.
+`ANDROID_VIEW_CLIENT_HOME` contains the path to the [AndroidViewClient](https://github.com/dtmilano/AndroidViewClient) directory. This is the directory containing `src/` and `tools/`.
 
 For example:
 
     export ANDROID_VIEW_CLIENT_HOME=/home/user/workspace/AndroidViewClient/AndroidViewClient
-
-## ANDROID_VIEW_CLIENT_VERSION
-`ANDROID_VIEW_CLIENT_VERSION` contains the version number of the **jar** file that will be loaded as plugin from `$ANDROID_VIEW_CLIENT_HOME/bin` directory.
-This is a string like `2.3.13`.
-
-For example:
-
-    export ANDROID_VIEW_CLIENT_VERSION='2.3.13'
-
 
 ## PYTHONPATH
 `PYTHONPATH` alternatively this variable can be used to locate modules. This is very useful when scripts are run from Eclipse using PyDev.
@@ -76,38 +63,39 @@ For example:
 usage: culebra [OPTION]... [serialno]
 
 Options:
-  -H, --help                       prints this help
-  -V, --verbose                    verbose comments
-  -v, --version                    prints version number and exists
+  -H, --help                       prints this help                             
+  -V, --verbose                    verbose comments                             
+  -v, --version                    prints version number and exists             
   -I, --ignore-secure-device
-  -E, --ignore-version-check       ignores ADB version check
+  -E, --ignore-version-check       ignores ADB version check                    
   -F, --force-view-server-use
   -S, --do-not-start-view-server
-  -k, --do-not-ignore-uiautomator-killed don't ignore UiAutomator killed
+  -k, --do-not-ignore-uiautomator-killed don't ignore UiAutomator killed              
   -w, --window=WINDOW              use WINDOW content (default: -1, all windows)
-  -i, --find-views-by-id=BOOL      whether to use findViewById() in script
-  -t, --find-views-with-text=BOOL  whether to use findViewWithText() in script
+  -i, --find-views-by-id=BOOL      whether to use findViewById() in script      
+  -t, --find-views-with-text=BOOL  whether to use findViewWithText() in script  
   -d, --find-views-with-content-description=BOOL whether to use findViewWithContentDescription
-  -r, --use-regexps                use regexps in matches
+  -r, --use-regexps                use regexps in matches                       
   -C, --verbose-comments
-  -U, --unit-test-class            generates unit test class and script
+  -U, --unit-test-class            generates unit test class and script         
   -M, --unit-test-method=NAME      generates unit test method. Can be used with or without -U
   -j, --use-jar=BOOL               use jar and appropriate shebang to run script (deprecated)
-  -D, --use-dictionary=BOOL        use a dictionary to store the Views found
+  -D, --use-dictionary=BOOL        use a dictionary to store the Views found    
   -K, --dictionary-keys-from=VALUE dictionary keys from: id, text, content-description
   -R, --auto-regexps=LIST          auto regexps (i.e. clock), implies -r. help list options
-  -a, --start-activity=COMPONENT   starts Activity before dump
-  -o, --output=FILENAME            output filename
-  -A, --interactive                interactive
+  -a, --start-activity=COMPONENT   starts Activity before dump                  
+  -o, --output=FILENAME            output filename                              
+  -A, --interactive                interactive                                  
   -p, --prepend-to-sys-path        prepend environment variables values to sys.path
-  -f, --save-screenshot=FILENAME   save screenshot to file
-  -W, --save-view-screenshots=DIR  save View screenshots to files in directory
-  -G, --gui                        presents the GUI (EXPERIMENTAL)
-  -u, --do-not-verify-initial-screen-dump do not verify initial screen dump state
-  -P, --scale=FLOAT                scale percentage (i.e. 0.5)
-  -O, --orientation-locked         orientation locked in generated test
-  -s, --serialno=LIST              device serial number (can be more than 1)
-  -m, --multi-device               enables multi-device test generation 
+  -f, --save-screenshot=FILENAME   save screenshot to file                      
+  -W, --save-view-screenshots=DIR  save View screenshots to files in directory  
+  -G, --gui                        presents the GUI (EXPERIMENTAL)              
+  -u, --do-not-verify-screen-dump  do not verify screen state after dump        
+  -P, --scale=FLOAT                scale percentage (i.e. 0.5)                  
+  -O, --orientation-locked         orientation locked in generated test         
+  -s, --serialno=LIST              device serial number (can be more than 1)    
+  -m, --multi-device               enables multi-device test generation         
+  -L, --log-actions                log actions using logcat                     
 ```
 
 ## -H | --help
