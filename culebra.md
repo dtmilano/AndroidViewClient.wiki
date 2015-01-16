@@ -32,11 +32,13 @@ It conveys the full power of [AndroidViewClient](https://github.com/dtmilano/And
 * _full python script_ that you can just to verify some simple case or produce some action on the target device or emulator
 * _python unittest method_ that can be later included as an additional test in a previously generated test case class
 
-[dump.py](dump.py) is a script that helps obtaining the _dump_ of the content of the screen currently present on a device or emulator. `dump.py` provides the result as a tree of Views representing the logical content of the screen.
+[dump](dump) is on of the tools and it helps obtaining the _dump_ of the content of the screen currently present on a device or emulator. `dump` provides the result as a tree of Views representing the logical content of the screen.
 
-In a similar fashion, `culebra` generates a script, the logically represents and verifies the content of the screen, but instead of comparing bitmaps or using optical character recognition it uses Views properties as main component. In this script `culebra` can find and verify the existence of Views having a specific ID, some text or text matching some pattern or content descriptions.  
+In a similar fashion, `culebra` generates a script, the logically represents and verifies the content of the screen, unless contrary it's indicated, but instead of comparing bitmaps or using optical character recognition it uses View properties as main concept.
 
-Some time ago, I wrote an article about [visual image comparison in monkeyrunner](http://dtmilano.blogspot.ca/2011/04/monkeyrunner-visual-image-comparison.html), which is also a valid approach for some situations, but the ability to obtain the tree of Views provides a flexibility and effectiveness very difficult to parallel using graphical methods. One of the advantages is the device, screen, resolution and density independence that allows to run the same test on different devices.
+In this script `culebra` can find and verify the existence of Views having a specific ID, some text or text matching some pattern or content descriptions.  
+
+Some time ago, I wrote an article about [visual image comparison in monkeyrunner](http://dtmilano.blogspot.ca/2011/04/monkeyrunner-visual-image-comparison.html), which is also a valid approach for some situations, but the ability to obtain the tree of Views provides a flexibility and effectiveness very difficult to parallel using graphical methods. One of the advantages is the device, screen, resolution and density independence that allows to run the same test on different devices without being affected by this change.
 
 
 # Environment
