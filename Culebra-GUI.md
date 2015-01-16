@@ -96,9 +96,9 @@ Examples:
                                                in MyTestCase
 ```
 
-One of the interesting options which is available for running the generated script file is --verbose. It   makes the script more talkative which helps users to see where the test failed in case it did.
+One of the interesting options shown above is `--verbose`. It makes the script more talkative which helps users to see what the script is actually running and most importantly, where the test failed in case it did.
 
-Here is an example of the expected output when the test case pass:
+Here is an example of the expected output when the test case passes:
 
 ```
 $ ./myTestCase.py --verbose
@@ -228,7 +228,7 @@ Ran 1 test in 23.694s
 OK
 ```
 
-In case of failure, like running the same generated script on the wrong screen you should get something similar to the following:
+In case of a failure, like running the same generated script on the wrong screen you should get something similar to the following:
 
 ```
 $ ./myTestCase.py --verbose
