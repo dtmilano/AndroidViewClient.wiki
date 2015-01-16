@@ -27,6 +27,11 @@ ___________________/  /__/  /__/  /__/  /________________________________
 Its main use is to generate templates or scripts that can later be adapted to suit the most demanding needs.
 It conveys the full power of [AndroidViewClient](https://github.com/dtmilano/AndroidViewClient) and python together.
 
+`culebra`, independently of the use of the GUI feature, can generate 3 different type of scripts or snippets:
+* _full python unittest script_ that you can just run to verify some case or cases
+* _full python script_ that you can just to verify some simple case or produce some action on the target device or emulator
+* _python unittest method_ that can be later included as an additional test in a previously generated test case class
+
 [dump.py](dump.py) is a script that helps obtaining the _dump_ of the content of the screen currently present on a device or emulator. `dump.py` provides the result as a tree of Views representing the logical content of the screen.
 
 In a similar fashion, `culebra` generates a script, the logically represents and verifies the content of the screen, but instead of comparing bitmaps or using optical character recognition it uses Views properties as main component. In this script `culebra` can find and verify the existence of Views having a specific ID, some text or text matching some pattern or content descriptions.  
