@@ -100,3 +100,130 @@ One of the interesting options which is available for running the generated scri
 
 Here is an example if the output:
 
+```
+$ ./myTestCase.py --verbose
+testSomething (__main__.CulebraTests) ... CULEBRA: dumping content of window=-1
+CULEBRA: finding view with id=id/no_id/1
+CULEBRA: finding view with id=id/no_id/2
+CULEBRA: finding view with id=id/no_id/3
+CULEBRA: finding view with id=id/no_id/4
+CULEBRA: finding view with id=id/no_id/5
+CULEBRA: finding view with id=id/no_id/6
+CULEBRA: finding view with id=id/no_id/7
+CULEBRA: finding view with id=id/no_id/8
+CULEBRA: finding view with id=id/no_id/9
+CULEBRA: finding view with id=id/no_id/10
+CULEBRA: finding view with id=id/no_id/11
+CULEBRA: finding view with id=id/no_id/12
+CULEBRA: finding view with id=id/no_id/13
+CULEBRA: finding view with id=id/no_id/14
+CULEBRA: finding view with id=id/no_id/15
+CULEBRA: finding view with id=id/no_id/16
+CULEBRA: finding view with id=id/no_id/17
+CULEBRA: finding view with id=id/no_id/18
+CULEBRA: finding view with id=id/no_id/19
+CULEBRA: finding view with id=id/no_id/20
+CULEBRA: finding view with id=id/no_id/21
+CULEBRA: finding view with id=id/no_id/22
+CULEBRA: finding view with id=id/no_id/23
+CULEBRA: finding view with id=id/no_id/24
+CULEBRA: finding view with id=id/no_id/25
+CULEBRA: finding view with id=id/no_id/26
+CULEBRA: finding view with id=id/no_id/27
+CULEBRA: finding view with id=id/no_id/28
+CULEBRA: finding view with id=id/no_id/29
+CULEBRA: finding view with id=id/no_id/30
+CULEBRA: finding view with id=id/no_id/31
+CULEBRA: finding view with id=id/no_id/32
+CULEBRA: finding view with id=id/no_id/33
+CULEBRA: finding view with id=id/no_id/34
+CULEBRA: finding view with id=id/no_id/35
+CULEBRA: finding view with id=id/no_id/36
+CULEBRA: finding view with id=id/no_id/37
+CULEBRA: finding view with id=id/no_id/38
+CULEBRA: finding view with id=id/no_id/39
+CULEBRA: finding view with id=id/no_id/40
+CULEBRA: finding view with id=id/no_id/41
+CULEBRA: finding view with id=id/no_id/42
+CULEBRA: finding view with id=id/no_id/43
+CULEBRA: finding view with id=id/no_id/44
+CULEBRA: finding view with id=id/no_id/45
+CULEBRA: finding view with id=id/no_id/46
+CULEBRA: finding view with id=id/no_id/47
+CULEBRA: finding view with id=id/no_id/48
+CULEBRA: finding view with id=id/no_id/49
+CULEBRA: finding view with id=id/no_id/50
+CULEBRA: finding view with id=id/no_id/51
+CULEBRA: touching view with content-description=u'''Settings'''
+CULEBRA: dumping content of window=-1
+CULEBRA: finding view with id=id/no_id/1
+CULEBRA: finding view with id=id/no_id/2
+CULEBRA: finding view with id=id/no_id/3
+CULEBRA: finding view with id=id/no_id/4
+CULEBRA: finding view with id=id/no_id/5
+CULEBRA: finding view with id=id/no_id/6
+CULEBRA: finding view with id=id/no_id/7
+CULEBRA: finding view with id=id/no_id/8
+CULEBRA: finding view with id=id/no_id/9
+CULEBRA: finding view with id=id/no_id/10
+CULEBRA: finding view with id=id/no_id/11
+CULEBRA: finding view with id=id/no_id/12
+CULEBRA: finding view with id=id/no_id/13
+CULEBRA: finding view with id=id/no_id/14
+CULEBRA: finding view with id=id/no_id/15
+CULEBRA: finding view with id=id/no_id/16
+CULEBRA: finding view with id=id/no_id/17
+CULEBRA: finding view with id=id/no_id/18
+CULEBRA: finding view with id=id/no_id/19
+CULEBRA: finding view with id=id/no_id/20
+CULEBRA: finding view with id=id/no_id/21
+CULEBRA: finding view with id=id/no_id/22
+CULEBRA: finding view with id=id/no_id/23
+CULEBRA: finding view with id=id/no_id/24
+CULEBRA: finding view with id=id/no_id/25
+CULEBRA: finding view with id=id/no_id/26
+CULEBRA: finding view with id=id/no_id/27
+CULEBRA: finding view with id=id/no_id/28
+CULEBRA: finding view with id=id/no_id/29
+CULEBRA: finding view with id=id/no_id/30
+CULEBRA: finding view with id=id/no_id/31
+CULEBRA: finding view with id=id/no_id/32
+CULEBRA: finding view with id=id/no_id/33
+CULEBRA: finding view with id=id/no_id/34
+CULEBRA: finding view with id=id/no_id/35
+CULEBRA: finding view with id=id/no_id/36
+CULEBRA: finding view with id=id/no_id/37
+CULEBRA: finding view with id=id/no_id/38
+CULEBRA: finding view with id=id/no_id/39
+CULEBRA: finding view with id=id/no_id/40
+CULEBRA: finding view with id=id/no_id/41
+CULEBRA: finding view with id=id/no_id/42
+CULEBRA: finding view with id=id/no_id/43
+CULEBRA: finding view with id=id/no_id/44
+CULEBRA: finding view with id=id/no_id/45
+CULEBRA: finding view with id=id/no_id/46
+CULEBRA: finding view with id=id/no_id/47
+CULEBRA: finding view with id=id/no_id/48
+CULEBRA: finding view with id=id/no_id/49
+CULEBRA: finding view with id=id/no_id/50
+CULEBRA: finding view with id=id/no_id/51
+CULEBRA: finding view with id=id/no_id/52
+CULEBRA: finding view with id=id/no_id/53
+CULEBRA: finding view with id=id/no_id/54
+CULEBRA: finding view with id=id/no_id/55
+CULEBRA: finding view with id=id/no_id/56
+CULEBRA: finding view with id=id/no_id/57
+CULEBRA: finding view with id=id/no_id/58
+CULEBRA: finding view with id=id/no_id/59
+CULEBRA: finding view with id=id/no_id/60
+CULEBRA: finding view with id=id/no_id/61
+CULEBRA: finding view with id=id/no_id/62
+CULEBRA: finding view with id=id/no_id/63
+CULEBRA: finding view with id=id/no_id/64
+ok
+
+----------------------------------------------------------------------
+Ran 1 test in 23.694s
+
+OK
+```
