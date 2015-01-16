@@ -75,7 +75,7 @@ For instance, after generating the script with the logging and unit test options
 `culebra -LGU -o ~/myTestCase.py`
 
 Try to run the generated file with --help option. You should get something like below:
-
+```
 $ ./myTestCase.py --help
 Usage: myTestCase.py [options] [test] [...]
 
@@ -94,3 +94,4 @@ Examples:
   myTestCase.py MyTestCase.testSomething      - run MyTestCase.testSomething
   myTestCase.py MyTestCase                    - run all 'test*' test methods
                                                in MyTestCase
+```
