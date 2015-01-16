@@ -265,4 +265,6 @@ As you can see from above, it's very easy to know what is the problem and the ca
 Which means the script was executed on the wrong screen that has been previously generated for.
 
 
+
+
 > Happy testing with Culebra :)
