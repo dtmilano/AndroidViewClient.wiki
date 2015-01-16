@@ -252,7 +252,7 @@ Traceback (most recent call last):
     id_no_id_9 = self.vc.findViewWithTextOrRaise(u'Play Store')
   File "/usr/local/lib/python2.7/dist-packages/androidviewclient-9.0.1-py2.7.egg/com/dtmilano/android/viewclient.py", line 2303, in findViewWithTextOrRaise
     raise ViewNotFoundException("text", text, root)
-ViewNotFoundException: Couldn't find View with text='Stitcher' in tree with root=ROOT
+ViewNotFoundException: Couldn't find View with text='Play Store' in tree with root=ROOT
 
 ----------------------------------------------------------------------
 Ran 1 test in 4.183s
