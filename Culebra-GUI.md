@@ -98,7 +98,7 @@ Examples:
 
 One of the interesting options which is available for running the generated script file is --verbose. It   makes the script more talkative which helps users to see where the test failed in case it did.
 
-Here is an example if the output:
+Here is an example of the expected output when the test case pass:
 
 ```
 $ ./myTestCase.py --verbose
@@ -226,4 +226,36 @@ ok
 Ran 1 test in 23.694s
 
 OK
+```
+
+In case of failure, you should get something similar to the follow:
+
+```
+$ ./myTestCase.py --verbose
+testSomething (__main__.CulebraTests) ... CULEBRA: dumping content of window=-1
+CULEBRA: finding view with id=id/no_id/1
+CULEBRA: finding view with id=id/no_id/2
+CULEBRA: finding view with id=id/no_id/3
+CULEBRA: finding view with id=id/no_id/4
+CULEBRA: finding view with id=id/no_id/5
+CULEBRA: finding view with id=id/no_id/6
+CULEBRA: finding view with id=id/no_id/7
+CULEBRA: finding view with id=id/no_id/8
+CULEBRA: finding view with id=id/no_id/9
+ERROR
+
+======================================================================
+ERROR: testSomething (__main__.CulebraTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "./myTestCase.py", line 78, in testSomething
+    id_no_id_9 = self.vc.findViewWithTextOrRaise(u'Play Store')
+  File "/usr/local/lib/python2.7/dist-packages/androidviewclient-9.0.1-py2.7.egg/com/dtmilano/android/viewclient.py", line 2303, in findViewWithTextOrRaise
+    raise ViewNotFoundException("text", text, root)
+ViewNotFoundException: Couldn't find View with text='Stitcher' in tree with root=ROOT
+
+----------------------------------------------------------------------
+Ran 1 test in 4.183s
+
+FAILED (errors=1)
 ```
