@@ -139,7 +139,7 @@ Avoids starting the *ViewServer* even when it's not present on the device.
 This is useful when used in combination with [LocalViewServer](LocalViewServer).
 
 
-## -o | --output=FILE
+## -o, --output=FILE
 Saves the output of this tool to `FILE`.
 `FILE` execute permission is also set when this option is used to be able to run it.
 
@@ -181,8 +181,12 @@ When used in conjunction with `-r` or `--use-regexps` some cases are identified 
 the pattern is automatically replaced by pre-existing patterns.
 `LIST` is the list of replacements to apply separated by `,`.
 The supported pre-existing matches are:
-* **clock**
-Matches clock values (HH:MM) that may appear in some places like the statusbar.
+* **help**: prints this help
+* **all**: includes all the available regexps
+* **date**: (Mon|Tue|Wed|Thu|Fri|Sat|Sun), (January|February|March|April|May|June|July|August|September|October|November|December) [0123]\d
+* **battery**: Charging, \d\d%
+* **clock**: [012]?\d:[0-5]\d
+  Matches clock values (HH:MM) that may appear in some places like the statusbar.
 
 
 ## serialno
