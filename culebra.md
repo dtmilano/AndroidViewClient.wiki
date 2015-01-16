@@ -53,7 +53,7 @@ If you installed AndroidViewClient using `easy_install` or `pip` everything has 
 
 For example:
 
-    export ANDROID_VIEW_CLIENT_HOME=/home/user/workspace/AndroidViewClient/AndroidViewClient
+    export ANDROID_VIEW_CLIENT_HOME=/home/user/workspace/AndroidViewClient
 
 ## PYTHONPATH
 `PYTHONPATH` alternatively this variable can be used to locate modules. This is very useful when scripts are run from Eclipse using PyDev.
