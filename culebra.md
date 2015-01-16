@@ -98,7 +98,7 @@ Options:
   -L, --log-actions                log actions using logcat                     
 ```
 
-## -H | --help
+## -H, --help
 Prints the help message and command line usage
 
 
