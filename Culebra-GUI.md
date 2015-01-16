@@ -228,7 +228,7 @@ Ran 1 test in 23.694s
 OK
 ```
 
-In case of failure, you should get something similar to the follow:
+In case of failure, like running the same generated script on the wrong screen you should get something similar to the follow:
 
 ```
 $ ./myTestCase.py --verbose
