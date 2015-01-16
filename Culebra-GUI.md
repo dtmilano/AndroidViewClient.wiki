@@ -262,6 +262,6 @@ FAILED (errors=1)
 
 As you can see from above, it's very easy to know what is the problem and the cause of the failure. Like in this case, the test failed with the "ERROR" message at "CULEBRA: finding view with id=id/no_id/9" which is the "Play Store" icon.
 
-Which means the script was executed on the wrong screen that has been previously generated for.
+Which means the script was executed on a different screen other than the one that has been previously generated for.
 
 > Happy testing with Culebra :)
