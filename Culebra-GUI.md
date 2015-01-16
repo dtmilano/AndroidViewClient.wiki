@@ -74,7 +74,7 @@ For instance, generate the script with the logging `-L` and unit test `-U` optio
 
 `culebra -LGU -o ~/myTestCase.py`
 
-Then, type in terminal the name of the file followed with `--help`. You should get something similar to the following:
+Then, type in terminal the name of the output file followed with `--help`. You should get something similar to this:
 ```
 $ ./myTestCase.py --help
 Usage: myTestCase.py [options] [test] [...]
