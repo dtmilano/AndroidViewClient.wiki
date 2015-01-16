@@ -68,7 +68,7 @@ By unlocking the orientation, the window which displays the current snapshot of 
 
 To understand this feature, try to start your test with a portrait mode for instance then rotate the device and press F5 to refresh the snapshot which is displayed in the window on your computer. The window will change from portrait to a landscape mode to fit in the actual device new orientation.
 
-* The generated script file has a --help option that users might find it useful.
+* The generated script file has a --help option that users might find it useful
 
 For instance, after generating the script with the logging and unit test options enabled as follow:
 
