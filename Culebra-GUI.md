@@ -68,13 +68,13 @@ By unlocking the orientation, the window which displays the current snapshot of 
 
 To understand this feature, try to start your test with a portrait mode for instance then rotate the device and press F5 to refresh the snapshot which is displayed in the window on your computer. The window will change from portrait to a landscape mode to fit in the actual device new orientation.
 
-* When generating the script with the test runner -U option, the output source file will has a --help and other options that users might find very useful
+* When generating the script with the test runner -U option, Culebra injects the script file with some very useful options that can be listed using `--help`.
 
-For instance, after generating the script with the logging and unit test options enabled as shown in the following example:
+For instance, generate the script with the logging `-L` and unit test `-U` options enabled as shown in the following example:
 
 `culebra -LGU -o ~/myTestCase.py`
 
-Try to run the generated file with --help option. You should get something like below:
+Then, type in terminal the name of the file followed with `--help`. You should get something similar to the following:
 ```
 $ ./myTestCase.py --help
 Usage: myTestCase.py [options] [test] [...]
