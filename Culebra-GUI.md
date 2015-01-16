@@ -12,7 +12,7 @@ The generated script files are just ready for execution! after recording.
 
 Below is a simple way of how to lunch the GUI of the tool. After adb connect the the test agent/device run the following command line in the terminal:
 
-**`culebra -G`**
+`culebra -G`
 
 You should get a window that looks similar to the following:
 
@@ -20,13 +20,13 @@ You should get a window that looks similar to the following:
 
 In case the window is a bit large or larger than the screen then use the scaling option -which is set to 1 by default- to make it fits into your screen. Again from the command line run the following command:
 
-**`culebra --scale=0.5 -UG`**
+`culebra --scale=0.5 -UG`
 
 Please not that the scaling value can be any number between 0-1. However, from experience a 0.5 scale would be almost perfect for all devices and screen sizes. 
 
 This is basically the very simple way of launching the GUI of Culebra. However, there are a lot of other features available for users to take advantage of that can be listed by simply typing in terminal the following:
 
-**`culebra --help`**
+`culebra --help`
 
 # In-depth Usage 
 
@@ -34,45 +34,45 @@ The main idea of the GUI is to give users (like, testers and developers) the pow
 
 * First, in order to enable the unit test generation with the GUI use the following command:
 
-**`culebra -UG`**
+`culebra -UG`
 
 The -U will generate a unit test class and script and display it on the screen.
 
 * Second, to be able to save the script to a file add the -o option and the name of the file that you want the script to save into, like:
 
-**`culebra --scale=0.5 -UG -o myTestCase.py`**
+`culebra --scale=0.5 -UG -o myTestCase.py`
 
 In the output file, there will be two kind of scripts. The steps that have been performed by the user and the dump view of each state. When running the file it will repeat the steps and verify the screen state after dump.
 
 if you don't want the script to verify the screen state then add -u to the command line:
 
-**`culebra --scale=0.5 -uUG -o myTestCase.py`**
+`culebra --scale=0.5 -uUG -o myTestCase.py`
  
 * One of the important features that all users would use is logging the actions. To enable it add the -L option to the command line as shown below,
 
 To show the logging info on the terminal then run this command:
 
-**`culebra --scale=0.5 -L -uUG`**
+`culebra --scale=0.5 -L -uUG`
 
 Please note that the actions also will be included in the `adb logcat` command output.
 
 But in order to save the logging actions to the file along with the script then run the follow:
 
-**`culebra --scale=0.5 -L -uUG -o myTestCase.py`**
+`culebra --scale=0.5 -L -uUG -o myTestCase.py`
 
 * The orientation (Portrait/Landscape) is locked by default to the portrait mode. To unlock it add -O to the command line:
 
-**`culebra --scale=0.5 -O -uUG`**
+`culebra --scale=0.5 -O -uUG`
 
 By unlocking the orientation, the window which displays the current snapshot of the test device will change if the orientation of the device has changed.
 
 To understand this feature, try to start your test with a portrait mode for instance then rotate the device and press F5 to refresh the snapshot which is displayed in the window on your computer. The window will change from portrait to a landscape mode to fit in the actual device new orientation.
 
-* When generating the script with the test runner -U option, Culebra injects the script file with some very useful options that can be listed using **`--help`**.
+* When generating the script with the test runner -U option, Culebra injects the script file with some very useful options that can be listed using `--help`.
 
 For instance, generate the script with the logging `-L` and unit test `-U` options enabled as shown below:
 
-**`culebra -LGU -o ~/myTestCase.py`**
+`culebra -LGU -o ~/myTestCase.py`
 
 Then, type in terminal the name of the output file followed with `--help`. You should get something similar to this:
 ```
