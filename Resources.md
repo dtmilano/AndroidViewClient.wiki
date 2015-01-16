@@ -5,6 +5,10 @@ Screencasts and videos
 ----------------------
   * [AndroidViewClient setting display brightness with statusbar](http://www.youtube.com/watch?v=A6gNnO9Z0h4&feature=plcp)
   * [AndroidViewClient setting display brighness](http://www.youtube.com/watch?v=JmnpgF-pVh4&feature=plcp)
+  * [Culebra GUI: Multi device tests](http://youtu.be/tbO4Zh2W1yM)
+  * [Culebra GUI: Android Launcher Tests: Grab (1080p)](http://youtu.be/Ntc2Zp9NGas)
+  * [Culebra GUI: Android Calculator Tests (1080p)](http://youtu.be/bEm9_b_2nVc)
+  * [Culebra GUI: Running calc-1.py](http://youtu.be/wmwWpjD5awg)
 
 Posts
 -----
