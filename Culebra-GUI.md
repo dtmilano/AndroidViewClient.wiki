@@ -68,33 +68,33 @@ By unlocking the orientation, the window which displays the current snapshot of 
 
 To understand this feature, try to start your test with a portrait mode for instance then rotate the device and press F5 to refresh the snapshot which is displayed in the window on your computer. The window will change from portrait to a landscape mode to fit in the actual device new orientation.
 
-* When generating the script with the test runner -U option, Culebra injects the script file with some very useful options that can be listed using `--help`.
+* When generating the script with the test runner -U option, Culebra injects the script file with some very useful options that can be listed using **`--help`**.
 
 For instance, generate the script with the logging `-L` and unit test `-U` options enabled as shown below:
 
-`culebra -LGU -o ~/myTestCase.py`
+**`culebra -LGU -o ~/myTestCase.py`**
 
 Then, type in terminal the name of the output file followed with `--help`. You should get something similar to this:
-```
-$ ./myTestCase.py --help
-Usage: myTestCase.py [options] [test] [...]
+**```**
+**$ ./myTestCase.py --help**
+**Usage: myTestCase.py [options] [test] [...]**
 
-Options:
-  -h, --help       Show this message
-  -v, --verbose    Verbose output
-  -q, --quiet      Minimal output
-  -s, --serialno s The serial number[s] to connect to or 'all'
-  -f, --failfast   Stop on first failure
-  -c, --catch      Catch control-C and display results
-  -b, --buffer     Buffer stdout and stderr during test runs
+**Options:**
+  **-h, --help       Show this message**
+  **-v, --verbose    Verbose output**
+  **-q, --quiet      Minimal output**
+  **-s, --serialno s The serial number[s] to connect to or 'all'**
+  **-f, --failfast   Stop on first failure**
+  **-c, --catch      Catch control-C and display results**
+  **-b, --buffer     Buffer stdout and stderr during test runs**
 
-Examples:
-  myTestCase.py                               - run default set of tests
-  myTestCase.py MyTestSuite                   - run suite 'MyTestSuite'
-  myTestCase.py MyTestCase.testSomething      - run MyTestCase.testSomething
-  myTestCase.py MyTestCase                    - run all 'test*' test methods
-                                               in MyTestCase
-```
+**Examples:**
+  **myTestCase.py                               - run default set of tests**
+  **myTestCase.py MyTestSuite                   - run suite 'MyTestSuite'**
+  **myTestCase.py MyTestCase.testSomething      - run MyTestCase.testSomething**
+  **myTestCase.py MyTestCase                    - run all 'test*' test methods**
+                                               **in MyTestCase**
+**```**
 
 One of the interesting options shown above is `--verbose`. It makes the script more talkative which helps users to see what the script is actually running and most importantly, where the test failed in case it did.
 
