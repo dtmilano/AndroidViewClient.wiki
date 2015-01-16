@@ -117,6 +117,8 @@ Ignores that a device is in secured as explained in [secure mode](Secure-mode).
 
 This is useful when used in combination with [LocalViewServer](LocalViewServer).
 
+## -E, --ignore-version-check
+Ignores the `adb` version check which is performed at the beginning.
 
 ## -F | --force-view-server-use
 Forces the use of *ViewServer* even if the conditions to use *UiAutomator* are present. These conditions are depicted in [Select the correct implementation](wiki#select-the-correct-implementation).
