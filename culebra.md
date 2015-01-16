@@ -105,7 +105,13 @@ Prints the help message and command line usage
 ## -V, --verbose
 Sets the verbose mode for the script.
 
+## -v, --version
+Prints the `culebra` version information and exists.
 
+For example:
+
+    culebra 9.2.0
+ 
 ## -I, --ignore-secure-device
 Ignores that a device is in secured as explained in [secure mode](Secure-mode).
 
