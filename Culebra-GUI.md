@@ -70,7 +70,7 @@ To understand this feature, try to start your test with a portrait mode for inst
 
 * When generating the script with the test runner -U option, Culebra injects the script file with some very useful options that can be listed using `--help`.
 
-For instance, generate the script with the logging `-L` and unit test `-U` options enabled as shown in the following example:
+For instance, generate the script with the logging `-L` and unit test `-U` options enabled as shown below:
 
 `culebra -LGU -o ~/myTestCase.py`
 
