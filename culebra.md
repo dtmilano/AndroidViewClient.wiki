@@ -120,6 +120,12 @@ This is useful when used in combination with [LocalViewServer](LocalViewServer).
 ## -E, --ignore-version-check
 Ignores the `adb` version check which is performed at the beginning.
 
+If you receive an error like this one
+
+    RuntimeError: ERROR: Incorrect ADB server version 00040022 (expecting one of ['00040020', '0004001f'])
+
+which happens when the target device has an `adb` server version not compatible with [AndroidViewClient], *-E* can be used to override the check. However, because the `adb` version is not know it may fail later.
+
 ## -F | --force-view-server-use
 Forces the use of *ViewServer* even if the conditions to use *UiAutomator* are present. These conditions are depicted in [Select the correct implementation](wiki#select-the-correct-implementation).
 Basically, if the device run on *API 16* or greater it can use *UiAutomator*, but if for some reason you want to still use the previous *ViewServer* method you can force it using this option.
