@@ -95,3 +95,8 @@ Examples:
   myTestCase.py MyTestCase                    - run all 'test*' test methods
                                                in MyTestCase
 ```
+
+One of the interesting options which is available when running the generated script file is --verbose. It   makes the script become more talkative which helps users to see where the test failed in case it did.
+
+Here is an example if the output:
+
