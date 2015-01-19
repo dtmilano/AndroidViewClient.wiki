@@ -188,6 +188,9 @@ The supported pre-existing matches are:
 * **clock**: [012]?\d:[0-5]\d
   Matches clock values (HH:MM) that may appear in some places like the statusbar.
 
+## -G, --gui
+Starts `culebra` GUI.
+Complete information about this mode can be found at [CulebraGUI].
 
 ## serialno
 Specifies the serial number of the device to use if the device serial number cannot be determined automatically for some reason or if there are several devices connected.
