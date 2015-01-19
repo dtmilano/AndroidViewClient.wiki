@@ -42,10 +42,10 @@ Some time ago, I wrote an article about [visual image comparison in monkeyrunner
 
 
 # Environment
-In order to run `culebra` and any other [AndroidViewClient](https://github.com/dtmilano/AndroidViewClient) script some environment variables should be provided containing the right values that allow the script to find other components.
+In order to run `culebra` and any other [[AndroidViewClient]](https://github.com/dtmilano/AndroidViewClient) script some environment variables should be provided containing the right values that allow the script to find other components.
 
 ## PATH
-You need `python` and [AndroidViewClient] tools in the path.
+You need `python` and [[AndroidViewClient]] tools in the path.
 If you installed AndroidViewClient using `easy_install` or `pip` everything has been done for you.
 
 ## ANDROID_VIEW_CLIENT_HOME
@@ -190,7 +190,7 @@ The supported pre-existing matches are:
 
 ## -G, --gui
 Starts `culebra` GUI.
-Complete information about this mode can be found at [Culebra-GUI].
+Complete information about this mode can be found at [[Culebra-GUI]].
 
 ## serialno
 Specifies the serial number of the device to use if the device serial number cannot be determined automatically for some reason or if there are several devices connected.
