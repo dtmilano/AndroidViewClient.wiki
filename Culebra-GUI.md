@@ -100,6 +100,8 @@ One of the interesting options shown above is `--verbose`. It makes the script m
 
 Here is an example of the expected output when the test case passes:
 
+[[images/culebra-gui_in-depth-usage_launcher.png]]
+
 ```
 $ ./myTestCase.py --verbose
 testSomething (__main__.CulebraTests) ... CULEBRA: dumping content of window=-1
@@ -229,6 +231,8 @@ OK
 ```
 
 In case of a failure, like running the same generated script on the wrong screen you should get something similar to the following:
+
+[[images/culebra-gui_in-depth-usage_settings.png]]
 
 ```
 $ ./myTestCase.py --verbose
