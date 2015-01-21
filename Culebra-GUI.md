@@ -1,4 +1,4 @@
-Culebra ,with its user friendly GUI, is a very powerful tool for generating ready-to-execute scripts for Black box testing purposes. 
+Culebra ,with its user friendly GUI, is a very powerful tool for generating ready-to-execute scripts and tests for Black box testing purposes. 
 
 The GUI has too many features that help testers and developers manipulating their devices or test-agents by just using a (mouse & keyboard) while creating ready-to-execute script in the background and save it as a python file.
 
