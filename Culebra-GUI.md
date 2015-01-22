@@ -98,6 +98,8 @@ Examples:
 
 One of the interesting options shown above is `--verbose`. It makes the script more talkative which helps users to see what the script is actually running and most importantly, where the test failed in case it did.
 
+# Example
+
 Here is an example of the expected output when the test case passes:
 
 [[images/culebra-gui_in-depth-usage_launcher.png]]
