@@ -59,79 +59,22 @@ Alternative methods
 
 Strictly speaking, **AndroidViewClient** does not require installation to be used. Downloading the required components is all you need.
 
-> **IMPORTANT**: ~~AndroidViewClient and monkeyrunner are self contained tools so there is no need to download and install additional versions of python, jython or other components~~
+Tools
+=====
+This distribution includes the following [[AndroidViewClient]] tools:
+* dump
+* culebra
 
-Binary
-------
-~~Download the binary distribution from [**Github releases**](https://github.com/dtmilano/AndroidViewClient/releases).~~
+dump
+----
 
-> Previous versions were available through [Google Drive](https://drive.google.com/folderview?id=0B-LQuHEMta7PVTZwTENTRjdwVVE&usp=sharing).
+    $ dump --help
 
-### Tools
-~~This binary jar distribution includes the tools and a runner. This greatly simplifies the process of using [[AndroidViewClient]].~~
+culebra
+-------
 
-~~These tools can be run using java.~~
+    $ culebra --help
 
-> ~~**NOTE:** Replace `<version>` by the actual version number (i.e. `2.3.24`) in next commands~~
-
-```
-$ java -jar androidviewclient-<version>.jar
-usage: java -jar androidviewclient.jar COMMAND [OPTION]... [ARGS]...
-
-Commands:
-  dump
-  culebra
-```
-
-#### dump
-
-    $ java -jar androidviewclient-<version>.jar dump
-
-#### culebra
-
-    $ java -jar androidviewclient-<version>.jar culebra
-
-If you receive
-
-> ERROR: monkeyrunner was not found and Windows 7 does not support shebang in scripts. Aborting.
-
-it may be due to `monkeyrunner` not found in PATH.
-
-### Plugin
-This **jar** file can be used with [[shebang]] command line adding the `-plugin` option to `monkeyrunner`.
-For example:
-
-    #! /usr/local/bin/shebang monkeyrunner -plugin $AVC_HOME/bin/androidviewclient-$AVC_VERSION.jar @!
-
-Check the [[shebang]] page to see all the details for different platforms and OSs.
-
-Alternatively, if your are _suffering_ an operating system that does not support shebang you can use:
-
-    c:>\path\to\monkeyrunner -plugin \path\to\androidviewclient-<version>.jar myscript.py
-
-
-
-Source
-------
-You only need to clone the repository or download the [ZIP](https://github.com/dtmilano/AndroidViewClient/archive/master.zip) source distribution (which you have to unzip for **AndroidViewClient** to work) and set the environment variable `ANDROID_VIEW_CLIENT_HOME` or `PYTHONPATH` to allow the `monkeyrunner` interpreter to find the required modules.
-
-You may also need to set `ANDROID_HOME` environment variable to locate Android SDK installation and tools.
-
-### Building androidviewclient library
-Once you have the source downloaded you may want to create the `androidviewclient` library yourself, the one that is mentioned in [_**Installation - Binary**_](https://github.com/dtmilano/AndroidViewClient/wiki#binary).
-
-    $ cd /path/to/androidviewclient
-    $ cd AndroidViewClient
-    $ ant
-
-You will find the library in the `bin` directory.
-
-
-Documentation
--------------
-Documentation can also be downloaded from [**Github releases**](https://github.com/dtmilano/AndroidViewClient/releases).
-
-> Previous versions were avaiable trough [Google Drive](https://drive.google.com/folderview?id=0B-LQuHEMta7PUHgwR0xseDRKYVU&usp=sharing).
 
 Verifying environment setup
 ===========================
@@ -140,31 +83,31 @@ Before you begin, you can verify that your environment has been correctly setup 
 There is a simple script in examples that would help you do this verification.
 
     $ cd /path/to/androidviewclient
-    $ cd AndroidViewClient
     $ cd examples
-    $ monkeyrunner check-import.py --debug
+    $ python check-import.py
 
 if everything is fine, you will receive
 
 ```
-sys.path= ['/opt/android-sdk/tools/lib/monkeyrunner.jar', '/home/user/tmp/test/AndroidViewClient-master/AndroidViewClient/examples', '/opt/android-sdk-linux/tools/lib/Lib', '/opt/android-sdk-linux/tools/lib/jython-standalone-2.5.3.jar/Lib', '__classpath__', '__pyclasspath__/', '/home/user/tmp/test/AndroidViewClient-master/AndroidViewClient/src']
 OK
 ```
 
-however, if something went wrong you will receive the corresponding exception
+however, if something went wrong you will receive the corresponding exception.
+
+Use the `--debug` command line option to help you find the problem.
+
+You may receive an exception like
 
 ```
-130607 12:00:39.199:S [main] [com.android.monkeyrunner.MonkeyRunnerOptions] Script terminated due to an exception
-130607 12:00:39.199:S [main] [com.android.monkeyrunner.MonkeyRunnerOptions]Traceback (most recent call last):
-  File "/home/user/tmp/test/AndroidViewClient-master/AndroidViewClient/examples/check-import.py", line 25, in <module>
-    import com.dtmilano
-ImportError: No module named dtmilano
-
+Traceback (most recent call last):
+  File "check-import.py", line 35, in <module>
+    import com
+ImportError: No module named com
 ```
 
-this is due to the fact that `monkeyrunner` was not able to find the requested modules. To solve the problem you must set `ANDROID_VIEW_CLIENT_HOME` environment variable pointing to the directory containing the modules.
+this is due to the fact that `python` was not able to find the requested modules. To solve the problem you must set `ANDROID_VIEW_CLIENT_HOME` environment variable pointing to the directory containing the modules.
 
-    $ export ANDROID_VIEW_CLIENT_HOME=/path/to/androidviewclient/AndroidViewClient
+    $ export ANDROID_VIEW_CLIENT_HOME=/path/to/androidviewclient/
 
 Also, as a quick check of having the right directory set in `ANDROID_VIEW_CLIENT_HOME` you can do
 
@@ -174,23 +117,28 @@ Also, as a quick check of having the right directory set in `ANDROID_VIEW_CLIENT
 and the directories and files in the folder should be similar to
 
 ```
-total 40
--rw-rw-r-- 1 user group 1994 Jun  5 13:51 build.xml
-drwxrwxr-x 2 user group 4096 Jun  5 13:51 doc
-drwxrwxr-x 2 user group 4096 Jun  7 11:50 examples
--rw-rw-r-- 1 user group  206 Jun  5 13:51 project.properties
-drwxrwxr-x 3 user group 4096 Jun  5 13:51 src
-drwxrwxr-x 3 user group 4096 Jun  5 13:51 tests
-drwxrwxr-x 2 user group 4096 Jun  5 13:51 tools
-drwxrwxr-x 2 user group 4096 Jun  5 13:51 uml
--rw-rw-r-- 1 user group 4416 Jun  5 13:51 viewclient.epydoc
+total 80
+-rw-r--r--   1 diego  staff  11358 21 Jan 22:30 LICENSE
+-rw-r--r--   1 diego  staff    493 21 Jan 22:30 README.md
+-rwxr-xr-x   1 diego  staff   1299 21 Jan 22:30 avc-version
+-rw-r--r--   1 diego  staff   2181 21 Jan 22:30 build.xml
+drwxr-xr-x  59 diego  staff   2006 21 Jan 22:30 doc
+drwxr-xr-x   9 diego  staff    306 21 Jan 22:32 docs
+drwxr-xr-x  32 diego  staff   1088 21 Jan 22:30 examples
+-rw-r--r--   1 diego  staff    206 21 Jan 22:30 project.properties
+-rw-r--r--   1 diego  staff    962 21 Jan 22:30 setup.py
+drwxr-xr-x   4 diego  staff    136 21 Jan 22:30 src
+drwxr-xr-x   5 diego  staff    170 21 Jan 22:30 tests
+drwxr-xr-x   4 diego  staff    136 21 Jan 22:30 tools
+drwxr-xr-x   3 diego  staff    102 21 Jan 22:30 uml
+-rw-r--r--   1 diego  staff   4416 21 Jan 22:30 viewclient.epydoc
 ```
 
 Alternatively, you can set `PYTHONPATH` environment variable instead of `ANDROID_VIEW_CLIENT_HOME`. The only advantage in using this is that Eclipse and PyDev set this variable automatically from your project configuration. so if you are running scripts from the IDE there are no extra steps.
 
-However, if you are running scripts from the command line you can still use this variable. The only thing you should take into account is that now the `/src` directory must be part of the variable
+However, if you are running scripts from the command line you can still use this variable.
 
-    $ export PYTHONPATH=/path/to/androidviewclient/AndroidViewClient/src
+    $ export PYTHONPATH=/path/to/androidviewclient
 
 Select the correct implementation
 =================================
@@ -223,12 +171,12 @@ Source
 > `dump.py` has evolved from this simple script to a full fledged tool that will be soon moved to 
 > the `tools` directory.
 >
-> See the [[dump.py]] for details.
+> See the [[dump]] for details.
 
 We call this script `dump.py`
 
 ```python
-#! /usr/bin/env monkeyrunner
+#! /usr/bin/env python
 '''
 Copyright (C) 2012  Diego Torres Milano
 Created on Feb 3, 2012
@@ -236,23 +184,12 @@ Created on Feb 3, 2012
 @author: diego
 '''
    
-    
-import re
+
 import sys
 import os
     
-# This must be imported before MonkeyRunner and MonkeyDevice,
-# otherwise the import fails.
-# PyDev sets PYTHONPATH, use it
 try:
-    for p in os.environ['PYTHONPATH'].split(':'):
-        if not p in sys.path:
-            sys.path.append(p)
-except:
-    pass
-    
-try:
-    sys.path.append(os.path.join(os.environ['ANDROID_VIEW_CLIENT_HOME'], 'src'))
+    sys.path.insert(os.path.join(os.environ['ANDROID_VIEW_CLIENT_HOME'], 'src'))
 except:
     pass
    
