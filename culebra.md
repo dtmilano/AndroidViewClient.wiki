@@ -6,7 +6,10 @@ Also **Culebra** with its **user friendly GUI** is a very powerful tool for gene
 
 It's really beneficial here to mention that, even testers with zero-knowledge in scripting can use the tool to record their test cases to script files and re-run them easily on the test agents without any issues. Simply because they don't really need to edit, change or even know what's in those files.
 
-The generated script files are just ready for execution! after recording. 
+The generated script files are just ready for execution! after recording.
+
+And they contain this culebra so you can easily recognize them
+
 ```
                       __    __    __    __
                      /  \  /  \  /  \  /  \ 
@@ -15,10 +18,10 @@ ___________________/  /__/  /__/  /__/  /________________________________
                    | / \   / \   / \   / \   \___
                    |/   \_/   \_/   \_/   \    o \ 
                                            \_____/--<
-```
 
 @author: diego
 @author: Jennifer E. Swofford (ascii art snake)
+```
 
 # Introduction
 `culebra` is another extremely valuable tool in [AndroidViewClient](https://github.com/dtmilano/AndroidViewClient) toolbox.
