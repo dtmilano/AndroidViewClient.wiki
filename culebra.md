@@ -1,5 +1,4 @@
 <div style="text-align: left"><img src="images/culebra-logo-transparent.png"/></div>
-
 **Culebra** helps you create **AndroidViewClient** scripts generating a working template that can be
 modified to suit more specific needs.
 
