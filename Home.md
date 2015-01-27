@@ -168,7 +168,7 @@ The device shows several shortcuts, like Email, Camera, Settings, Gallery and th
 Source
 ------
 
-> `dump.py` has evolved from this simple script to a full fledged tool that will be soon moved to 
+> `dump.py` has evolved from this simple script to a full fledged tool that has been moved to 
 > the `tools` directory.
 >
 > See the [[dump]] for details.
