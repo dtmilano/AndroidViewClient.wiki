@@ -1,4 +1,4 @@
-[[images/culebra-logo-transparent.png]]
+[[images/culebra-logo-transparent-204x209.png]]
 
 **Culebra** helps you create **AndroidViewClient** scripts generating a working template that can be
 modified to suit more specific needs.
