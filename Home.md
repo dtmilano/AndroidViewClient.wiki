@@ -62,8 +62,8 @@ Strictly speaking, **AndroidViewClient** does not require installation to be use
 Tools
 =====
 This distribution includes the following [[AndroidViewClient]] tools:
-* dump
-* culebra
+* [[dump]]
+* [[culebra]]
 
 dump
 ----
