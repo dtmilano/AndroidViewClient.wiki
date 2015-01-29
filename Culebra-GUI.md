@@ -278,7 +278,11 @@ Which means the script was executed on a different screen other than the one tha
 # Context menu
 *Culebra GUI* has a context menu that helps you with some common actions. Depending on whether the place clicked with the *secondary mouse button* contains a View or not the menu offers different actions.
 
-## UiScrollable submenu
+## View actions
+### Take View snapshot
+Saves the snapshot of the View to a file.
+
+### UiScrollable submenu
 If the View is scrollable, or if its parent is scrollable too, as sometimes when you click you do it on the children, so `culebra` redirects the scrolling actions to the parent to keep things simple, the *UiScrollable submenu* provides:
 - Fling backward
 - Fling forward
@@ -287,5 +291,18 @@ If the View is scrollable, or if its parent is scrollable too, as sometimes when
 
 [[images/culebra-context_menu-uiscrollable.png]]
 
+## Global actions
+### Drag dialog
+### Take snapshot and save to file
+### Control Panel
+### Long touch point using PX
+### Touch using DIP
+### Touch using PX
+### Generates a sleep() on output script
+### Toggle generating Test Condition
+### Touch Zones
+### Refresh
 
+## culebra actions
+### Quit
 > Happy testing with Culebra :)
