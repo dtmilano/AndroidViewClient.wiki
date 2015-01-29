@@ -1,5 +1,5 @@
 # Introduction
-`dump.py` is an extremely valuable tool if you are developing tests or scripts based on [AndroidViewClient](https://github.com/dtmilano/AndroidViewClient).
+`dump` is an extremely valuable tool if you are developing tests or scripts based on [AndroidViewClient](https://github.com/dtmilano/AndroidViewClient).
 
 It was created as a simple example to demonstrate [AndroidViewClient](https://github.com/dtmilano/AndroidViewClient) features but it became something more than that.
 Nevertheless, the intention is to keep it simple enough to be used as an example, so some extra features will be provided by different tools.
