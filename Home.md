@@ -1,6 +1,6 @@
 AndroidViewClient
 =================
-**AndroidViewClient** is ~~an extension to [monkeyrunner](http://developer.android.com/tools/help/monkeyrunner_concepts.html)~~ a 100% pure python tool that simplifies test script creation and _android test automation_, providing higher level operations and the ability of obtaining the tree of Views present at any given moment on the device or emulator screen and perform operations on it.
+**AndroidViewClient** is ~~an extension to [monkeyrunner](http://developer.android.com/tools/help/monkeyrunner_concepts.html)~~ a 100% pure python library and tools that simplifies test script creation and _android test automation_, providing higher level operations and the ability of obtaining the tree of Views present at any given moment on the device or emulator screen and perform operations on it.
 
 As it's 100% pure python it doesn't require `monkeyrunner`, `jython` or any interpreter other than `python`.
 
