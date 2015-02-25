@@ -270,10 +270,13 @@ As you can see from above, it's very easy to know what is the problem and the ca
 
 Which means the script was executed on a different screen other than the one that has been previously generated for.
 
-* ToDo:
+* Sometimes, you might encounter a case when you need to tell the tool what to use in the scripted output file when touching the views on the screen. Like, finding a view using one or more of the following options:
 
-`culebra -GOLIVEitUp`
+`findViewWithContentDescription`
+`findViewWithText`
+`findViewById`
 
+The default is 
 
 # Context menu
 *Culebra GUI* has a context menu that helps you with some common actions. Depending on whether the place clicked with the *secondary mouse button* contains a View or not the menu offers different actions.
