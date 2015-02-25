@@ -270,13 +270,20 @@ As you can see from above, it's very easy to know what is the problem and the ca
 
 Which means the script was executed on a different screen other than the one that has been previously generated for.
 
-* Sometimes, you might encounter a case when you need to tell the tool what to use in the scripted output file when touching the views on the screen. Like, finding a view using one or more of the following options:
+* Sometimes, you might encounter a case where you want the tool to use a specific touching method in the scripted output file when touching the views on the screen. Like, finding a view using one or more of the following options:
 
 `findViewWithContentDescription`
 `findViewWithText`
 `findViewById`
 
-The default is 
+In this case all you need to do is to turn the one(s) you don't need off.
+
+For instance you want to perform the touches on the screen using "text" and "id" only then you can turn the "description" option off:
+
+`culebra --scale=0.5 -d off -uG -o .py`
+
+Same applies to the other two. Also note that you can turn more than one off at the same time in case you want to use one of them only.
+
 
 # Context menu
 *Culebra GUI* has a context menu that helps you with some common actions. Depending on whether the place clicked with the *secondary mouse button* contains a View or not the menu offers different actions.
