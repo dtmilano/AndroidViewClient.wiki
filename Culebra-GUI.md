@@ -290,7 +290,7 @@ Same applies to the other two. Also note that you can turn more than one off at 
 
 ## View actions
 ### Take View snapshot
-Saves the snapshot of the View to a file.
+Saves the snapshot of the View to a file. Take into account that it is important where you click to display the context menu because this will be the View used.
 
 ### UiScrollable submenu
 If the View is scrollable, or if its parent is scrollable too, as sometimes when you click you do it on the children, so `culebra` redirects the scrolling actions to the parent to keep things simple, the *UiScrollable submenu* provides:
