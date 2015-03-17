@@ -304,7 +304,10 @@ If the View is scrollable, or if its parent is scrollable too, as sometimes when
 [[images/culebra-context_menu-uiscrollable.png]]
 
 ## Global actions
+
 ### Drag dialog
+[[images/culebra-drag_dialog.png]]
+
 ### Take snapshot and save to file
 ### Control Panel
 ### Long touch point using PX
