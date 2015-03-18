@@ -1,4 +1,4 @@
-> General documentation about [[culebra]], not just its GUI, can be found in its own [[page]]
+> General documentation about [[culebra]], not just its GUI, can be found in its own [[page|culebra]]
 
 Culebra ,with its user friendly GUI, is a really powerful tool for generating ready-to-execute scripts and testcases for automating Black box testing. 
 
