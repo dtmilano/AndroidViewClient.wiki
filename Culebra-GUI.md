@@ -289,6 +289,8 @@ Same applies to the other two. Also note that you can turn more than one off at 
 ## View
 ### Tree
 
+[[images/culebra-view-tree.png]]
+
 ### View Details
 ## UiDevice
 ## Help
