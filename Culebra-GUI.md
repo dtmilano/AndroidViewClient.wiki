@@ -280,11 +280,18 @@ In this case all you need to do is to turn the one(s) you don't need off.
 
 For instance you want to perform the touches on the screen using "text" and "id" only then you can turn the "description" option off:
 
-`culebra --scale=0.5 -d off -uG -o .py`
+`culebra --scale=0.5 -d off -uG -o script.py`
 
 Same applies to the other two. Also note that you can turn more than one off at the same time in case you want to use one of them only.
 
+# Main Menu
+## File
+## View
+### Tree
 
+### View Details
+## UiDevice
+## Help
 # Context menu
 *Culebra GUI* has a context menu that helps you with some common actions. Depending on whether the place clicked with the *secondary mouse button* contains a View or not the menu offers different actions.
 
