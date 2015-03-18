@@ -75,10 +75,11 @@ culebra
 
     $ culebra --help
 
+[[Culebra GUI]] also provides an easy way of getting started. 
 
 Verifying environment setup
 ===========================
-Before you begin, you can verify that your environment has been correctly setup after following the steps mentioned in [_**Installation**_](https://github.com/dtmilano/AndroidViewClient/wiki#installation).
+Before you begin, you can verify that your environment has been correctly setup after following the steps mentioned in [_*Installation*_](https://github.com/dtmilano/AndroidViewClient/wiki#installation).
 
 There is a simple script in examples that would help you do this verification.
 
