@@ -1,3 +1,5 @@
+> General documentation about [[culebra]], not just its GUI, can be found in its own [[page]]
+
 Culebra ,with its user friendly GUI, is a really powerful tool for generating ready-to-execute scripts and testcases for automating Black box testing. 
 
 The GUI has many features that help testers and developers manipulating their devices or test-agents by just using a (mouse & keyboard) while creating ready-to-execute script in the background and save it as a python file.
