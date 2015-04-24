@@ -11,7 +11,7 @@ Some time ago, I wrote an article about [visual image comparison in monkeyrunner
 Power came at the cost of simplicity and some command line options were added to permit `dump.py` be used in a variety of cases.
 
 # Environment
-In order to run `dump.py` and any other [AndroidViewClient](https://github.com/dtmilano/AndroidViewClient) script some environment variables should be provided containing the right values that allow the script to find other components.
+In order to run `dump` and any other [AndroidViewClient](https://github.com/dtmilano/AndroidViewClient) script some environment variables should be provided containing the right values that allow the script to find other components.
 
 ## PATH
 `PATH` should contain the `<android-sdk>/tools` and `<android-sdk>/platform-tools` directories.
@@ -23,7 +23,7 @@ In the example above `<android-sdk>` represents the path to your Android SDK ins
 
 For example:
 
-    export ANDROID_VIEW_CLIENT_HOME=/home/user/workspace/AndroidViewClient/AndroidViewClient
+    export ANDROID_VIEW_CLIENT_HOME=/home/user/workspace/AndroidViewClient
 
 ## PYTHONPATH
 `PYTHONPATH` alternatively this variable can be used to locate modules. This is very useful when scripts are run from Eclipse using PyDev.
@@ -36,11 +36,33 @@ This is used by [[AndroidViewClient]] to find some components (i.e. `adb` or `ad
 Optional variable to specify the serial number of the device or emulator to use.
 
 # Usage
-    usage: dump.py [-H|--help] [-V|--verbose] [-I|--ignore-secure-device] 
-        [-F|--force-view-server-use] [-S|--do-not-start-view-server]
-        [-w|--window=WINDOW] [-i|--uniqueId] [-x|--position] [-d|--content-description]
-        [-c|--center] [serialno]
+```
+usage: dump [OPTION]... [serialno]
 
+Options:
+  -H, --help                       prints this help                             
+  -V, --verbose                    verbose comments                             
+  -v, --version
+  -I, --ignore-secure-device       ignore secure device                         
+  -E, --ignore-version-check       ignores ADB version check                    
+  -F, --force-view-server-use      force view server use (even if UiAutomator present)
+  -S, --do-not-start-view-server   don't start ViewServer                       
+  -k, --do-not-ignore-uiautomator-killed don't ignore UiAutomator killed              
+  -w, --window=WINDOW              dump WINDOW content (default: -1, all windows)
+  -a, --all                        dump all information about Views             
+  -i, --uniqueId                   dump View unique IDs                         
+  -x, --position                   dump View positions                          
+  -b, --bounds                     dump View bounds                             
+  -d, --content-description        dump View content descriptions               
+  -g, --tag                        dump View tags                               
+  -c, --center                     dump View centers                            
+  -f, --save-screenshot=FILE       save screenshot to file                      
+  -W, --save-view-screenshots=DIR  save View screenshots to files in directory  
+  -D, --do-not-dump-views          don't dump views, only useful if you specified -f or -W
+  -A, --device-art=MODEL           device art to frame screenshot               
+  -Z, --drop-shadow                drop shadow for device art screenshot        
+  -G, --glare                      screen glare over screenshot                 
+```
 
 ## -H | --help
 Prints the help message and command line usage
