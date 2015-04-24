@@ -191,3 +191,9 @@ The class for each View is printed as well as the assigned IDs, the text if any 
 allows you to obtain a beautiful screenshot like this one
 
 [[images/beautiful.png|width=400px]]
+
+Yet another interesting feature is the ability of detecting the phone art model and orientation automatically selecting the correct image as shown in the following example.
+
+    $ dump --save-screenshot /tmp/beautiful.png --do-not-dump-views --device-art=auto --drop-shadow --glare
+
+[[images/beautiful-land-nexus_4.png|width=800px]]
