@@ -35,6 +35,9 @@ This is used by [[AndroidViewClient]] to find some components (i.e. `adb` or `ad
 ## ANDROID_SERIAL
 Optional variable to specify the serial number of the device or emulator to use.
 
+## STUDIO_DIR
+Optional variable to specify the location of *Android Studio* installation. Use to obtain device art if `-A` or `--device-art` is used in conjunction with `-f` or `--save-screenshot`.
+
 # Usage
 ```
 usage: dump [OPTION]... [serialno]
