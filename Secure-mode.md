@@ -37,7 +37,7 @@ If you run it against any emulator (which is always not secure) it will return
     System is not secure: AVC will work
 
 ## dump
-[dump] is one of the tools provided with **AndroidViewClient**. In its latest versions it provides a `--verbose` option that will give you extra information about your device:
+[[dump]] is one of the tools provided with **AndroidViewClient**. In its latest versions it provides a `--verbose` option that will give you extra information about your device:
 
 ```bash
 $ dump --verbose
@@ -47,7 +47,7 @@ dump.py: ERROR: Device is secure, AndroidViewClient won't work.
     secure=1 debuggable=0 version=15 ignoresecuredevice=False
 ```
 
-See detailed information about [dump].
+See detailed information about [[dump]].
 
 ## Hierarchyviewer
 
