@@ -182,3 +182,10 @@ It's not possible to determine the serial number for the emulator and thus the w
 
 Following we have the View tree for the emulator in that precise moment.
 The class for each View is printed as well as the assigned IDs, the text if any and center's coordinates.
+
+## Obtaining beautiful screenshots
+`dump` now supports the addition of device art, shadows and glare to the screenshots taken.
+
+    $ dump --save-screenshot /tmp/sc1.png --do-not-dump-views --device-art=nexus_5 --drop-shadow --glare
+
+allows you to obtain a beautiful screenshot like this one
