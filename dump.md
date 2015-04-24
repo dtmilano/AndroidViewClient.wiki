@@ -75,6 +75,11 @@ Ignores that a device is in secured as explained in [secure mode](Secure-mode).
 
 This is useful when used in combination with [LocalViewServer](LocalViewServer).
 
+## -E | --ignore-version-check
+Ignores the ADB version check. In some cases, the ADB version running on the device does not match the
+version expected by *AndroidViewClient* and thus it exists with an error.
+This option allows you to bypass the test.
+
 ## -F | --force-view-server-use
 Forces the use of *ViewServer* even if the conditions to use *UiAutomator* are present. These conditions are depicted in [Select the correct implementation](wiki#select-the-correct-implementation).
 Basically, if the device run on *API 16* or greater it can use *UiAutomator*, but if for some reason you want to still use the previous *ViewServer* method you can force it using this option.
@@ -94,7 +99,7 @@ Dumps the content of WINDOW.
 ## -i | --uniqueIds
 Dumps unique ID's for all the Views. Sometimes Views have no unique ID's or even no ID's at all. This option generates a unique ID for each View and is printed in the dump.
 
-## -x|--position
+## -x | --position
 Dumps the Views' positions on the screen as (top, left, width, height)
 
 ## -d | --content-description
