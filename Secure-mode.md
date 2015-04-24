@@ -36,18 +36,18 @@ If you run it against any emulator (which is always not secure) it will return
 
     System is not secure: AVC will work
 
-## dump.py
-[dump.py](https://github.com/dtmilano/AndroidViewClient/blob/master/AndroidViewClient/examples/dump.py) is one of the examples provided with **AndroidViewClient** source. In its latest version if provides a `--verbose` option that will give you extra information about your device:
+## dump
+[dump](https://github.com/dtmilano/AndroidViewClient/blob/master/AndroidViewClient/examples/dump.py) is one of the tools provided with **AndroidViewClient**. In its latest versions it provides a `--verbose` option that will give you extra information about your device:
 
 ```bash
-$ ./dump.py --verbose
+$ dump --verbose
 Connecting to a device with serialno=.* with a timeout of 60 secs...
 Connected to device with serialno=.*
 dump.py: ERROR: Device is secure, AndroidViewClient won't work.
     secure=1 debuggable=0 version=15 ignoresecuredevice=False
 ```
 
-See detailed information about [[dump.py]].
+See detailed information about [[dump]].
 
 ## Hierarchyviewer
 
