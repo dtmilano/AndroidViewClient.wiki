@@ -117,7 +117,7 @@ This examples uses *UiAutomator* as the API 16 present in the emulator allows it
 Dumps center coordinates.
 Also sets verbose output.
 
-    $ dump.py -Vc
+    $ dump -Vc
 
 the dump obtained is
 
