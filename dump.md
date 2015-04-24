@@ -189,3 +189,5 @@ The class for each View is printed as well as the assigned IDs, the text if any 
     $ dump --save-screenshot /tmp/beautiful.png --do-not-dump-views --device-art=nexus_5 --drop-shadow --glare
 
 allows you to obtain a beautiful screenshot like this one
+
+[[images/beautiful.png|width=400px]]
