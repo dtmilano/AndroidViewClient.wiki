@@ -4,7 +4,7 @@
 
 > When we refer to **ViewServer** in general in this or any other document we are referring to any of the implementations: **System ViewServer** or **LocalViewServer** indistinctly
 
-**UiAutomator** works on Android API 16 and higher, so if your device has a previous version your only alternatives are [[System ViewServer]] or [[LocalViewServer]] (which does not require secure more disabled but you have to be able to modify application's source code and include a library).
+**UiAutomator** works on Android API 16 and higher, so if your device has a previous version your only alternatives are [[System ViewServer]] or [[LocalViewServer]] (which does not require secure mode disabled but you have to be able to modify application's source code and include a library).
 
 **System ViewServer** is started only when the device is not considered secure.
 
