@@ -5,3 +5,13 @@ Sometimes you want you test to install APK before it starts and possibly fail if
 
  <nowiki>$ culebra -uU --install-apk "/path/to/file.apk" -o /path/to/test.py
 </nowiki>
+
+Then the generated test will include a '''preconditions''' method like this one.
+
+ <nowiki>def preconditions(self):
+        if not super(CulebraTests, self).preconditions():
+            return False
+        if self.vc.installPackage("/path/to/file.apk") != 0:
+            return False
+        return True
+<nowiki>
