@@ -1,6 +1,9 @@
 __TOC__
 
 == Installing APKs as preconditions ==
+
+<blockquote>Requires version '''11.0.7''' or grerater</blockquote>
+
 Sometimes you want you test to install APK before it starts and possibly fail if installation is not successful.
 
  <nowiki>$ culebra -uU --install-apk "/path/to/file.apk" -o /path/to/test.py
