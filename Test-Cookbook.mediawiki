@@ -2,3 +2,6 @@ __TOC__
 
 == Installing APKs as preconditions ==
 Sometimes you want you test to install APK before it starts and possibly fail if installation is not successful.
+
+ <nowiki>$ culebra -uU --install-apk "/path/to/file.apk" -o /path/to/test.py
+</nowiki>
