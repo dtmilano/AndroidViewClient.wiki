@@ -64,6 +64,13 @@ Alternative methods
 
 Strictly speaking, **AndroidViewClient** does not require installation to be used. Downloading the required components is all you need.
 
+Download the **zip** or **tag.gz** from [releases](https://github.com/dtmilano/AndroidViewClient/releases), expand it, set the environment
+
+    $ export ANDROID_VIEW_CLIENT_HOME=/path/to/androidviewclient/
+
+and your ready to go.
+
+
 Tools
 =====
 This distribution includes the following [[AndroidViewClient]] tools:
