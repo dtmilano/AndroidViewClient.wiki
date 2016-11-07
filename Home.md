@@ -70,6 +70,11 @@ Download the **zip** or **tag.gz** from [releases](https://github.com/dtmilano/A
 
 and your ready to go.
 
+Dependencies
+============
+[[AndroidViewClient]] uses `adb` to connect to the devices so it should be available.
+
+> **INFORMATION**: Problems has been reported with some `adb` installed from unofficial packages or repositories, so to be sure install it from https://developer.android.com/studio/index.html
 
 Tools
 =====
