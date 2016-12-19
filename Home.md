@@ -25,7 +25,7 @@ If you don't have `easy_install` installed install the package `python-setuptool
 $ sudo apt-get install python-setuptools
 ```
 
-Alternatively, if you install packages via `pip` you can use it to install `setuptools` too
+Alternatively, if you install packages via `pip` you can use it to install `setuptools` too. `AndroidViewClient` requires Python 2 and is not compatible with Python 3.
 
 ```
 $ pip install -U setuptools  # not needed on Ubuntu
