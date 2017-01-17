@@ -1,3 +1,4 @@
+* [Alterdroid](https://bitbucket.org/gtangil/alterdroid)
 * [Aster](http://elinux.org/images/4/4e/Aster-_A_Remote_GUI_Control_Tool_for_the_Android_Platform.pdf)
 * [Code SDK](https://medium.com/codesdk/tutorial-23-androidviewclient-and-culebra-and-culebratester-demo-896f6165c1ab#.cs86norel)
 * [Comparative Study of Bluetooth Testing Automation Tools on Android](http://ijsetr.com/uploads/425316IJSETR1639-545.pdf)
