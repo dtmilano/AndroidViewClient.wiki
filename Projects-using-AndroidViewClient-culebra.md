@@ -8,4 +8,5 @@
 * [Monkey Gamer: Automatic Profiling of Android Games](http://liu.diva-portal.org/smash/get/diva2:644095/FULLTEXT01.pdf)
 * [PhantomNet](https://wiki.emulab.net/wiki/phantomnet/tutorial-interacting-and-scripting-on-the-ue-with-culebra)
 * [Quizduell Bot](http://www.floschnell.de/general/quizduell-bot.html)
+* [Writing Effective Automated Tests](https://www.google.ca/url?sa=t&rct=j&q=&esrc=s&source=web&cd=119&cad=rja&uact=8&ved=0ahUKEwiH6q_Tq8jRAhWI34MKHbNwDxU4bhAWCEYwCA&url=http%3A%2F%2Fs3.amazonaws.com%2Fconnect.linaro.org%2Flas16%2FPresentations%2FMonday%2FLAS16-102%2520-%2520Writing%2520Effective%2520Automated%2520Tests.pdf&usg=AFQjCNHh7EewAqFdGlL75uRWqRWxFeAFfg&sig2=4r3GBUaf77zGhAzHaCXqow)
 * [xdadevelopers: Python for automation using dtmilano's android ViewClient](https://forum.xda-developers.com/general/xda-university/guide-python-automation-using-dtmilanos-t3274345)
