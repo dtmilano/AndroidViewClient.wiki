@@ -1,1 +1,2 @@
 * [PhantomNet](https://wiki.emulab.net/wiki/phantomnet/tutorial-interacting-and-scripting-on-the-ue-with-culebra)
+* [xdadevelopers: Python for automation using dtmilano's android ViewClient](https://forum.xda-developers.com/general/xda-university/guide-python-automation-using-dtmilanos-t3274345)
