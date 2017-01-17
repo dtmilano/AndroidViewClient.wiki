@@ -1,4 +1,5 @@
 * [Alterdroid](https://bitbucket.org/gtangil/alterdroid)
+* [Android App Malware Detection - IIIT Hyderabad](http://web2py.iiit.ac.in/research_centres/publications/download/mastersthesis.pdf.81c9dbae50a570b8.76696a6179656e6472615f7468657369735f66696e616c2e706466.pdf)
 * [Aster](http://elinux.org/images/4/4e/Aster-_A_Remote_GUI_Control_Tool_for_the_Android_Platform.pdf)
 * [Code SDK](https://medium.com/codesdk/tutorial-23-androidviewclient-and-culebra-and-culebratester-demo-896f6165c1ab#.cs86norel)
 * [Comparative Study of Bluetooth Testing Automation Tools on Android](http://ijsetr.com/uploads/425316IJSETR1639-545.pdf)
