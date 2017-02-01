@@ -6,6 +6,7 @@
 * [Dependability Problems of Complex Information Systems](https://books.google.ca/books?id=bGUqBAAAQBAJ)
 * [Exception Fault Localization in Android Applications](https://www.researchgate.net/profile/Abbas_Heydarnoori/publication/301587225_Exception_Fault_Localization_in_Android_Applications/links/571b289408aee3ddc56920fc.pdf)
 * [How To Rape Ur Job](http://howtorapeurjob.tumblr.com/post/142986619516/androidviewclient-with-python-on-windows)
+* [Integrated TaaS platform for mobile development: architecture solutions](http://dl.acm.org/citation.cfm?id=2662415)
 * [Monkey Gamer: Automatic Profiling of Android Games](http://liu.diva-portal.org/smash/get/diva2:644095/FULLTEXT01.pdf)
 * [PhantomNet](https://wiki.emulab.net/wiki/phantomnet/tutorial-interacting-and-scripting-on-the-ue-with-culebra)
 * [Quizduell Bot](http://www.floschnell.de/general/quizduell-bot.html)
