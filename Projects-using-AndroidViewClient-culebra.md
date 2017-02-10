@@ -5,6 +5,7 @@
 * [Code SDK](https://medium.com/codesdk/tutorial-23-androidviewclient-and-culebra-and-culebratester-demo-896f6165c1ab#.cs86norel)
 * [Comparative Study of Bluetooth Testing Automation Tools on Android](http://ijsetr.com/uploads/425316IJSETR1639-545.pdf)
 * [Dependability Problems of Complex Information Systems](https://books.google.ca/books?id=bGUqBAAAQBAJ)
+* [Dynamic Analysis of Android Applications - PacSec](https://pacsec.jp/psj14/PSJ2014_Wenjun_Hey-%20We%20Catch%20You%20-%20Dynamic%20Analysis%20of%20Android%20Applications.pdf)
 * [Exception Fault Localization in Android Applications](https://www.researchgate.net/profile/Abbas_Heydarnoori/publication/301587225_Exception_Fault_Localization_in_Android_Applications/links/571b289408aee3ddc56920fc.pdf)
 * [How To Rape Ur Job](http://howtorapeurjob.tumblr.com/post/142986619516/androidviewclient-with-python-on-windows)
 * [Integrated TaaS platform for mobile development: architecture solutions](http://dl.acm.org/citation.cfm?id=2662415)
