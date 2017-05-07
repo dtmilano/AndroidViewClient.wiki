@@ -326,8 +326,10 @@ If the View is scrollable, or if its parent is scrollable too, as sometimes when
 
 ### Take snapshot and save to file
 ### Control Panel
+#### Keycodes
 [[images/culebra-control_panel-keycode.png]]
 
+#### Keyboard
 [[images/culebra-control_panel-keyboard.png]]
 
 ### Long touch point using PX
