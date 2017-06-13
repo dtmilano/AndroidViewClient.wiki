@@ -158,6 +158,11 @@ However, if you are running scripts from the command line you can still use this
 
     $ export PYTHONPATH=/path/to/androidviewclient
 
+
+API Documentation
+=================
+See [[API Documentation]].
+
 Select the correct implementation
 =================================
 Depending on various conditions some implementation may be the correct for your case.
