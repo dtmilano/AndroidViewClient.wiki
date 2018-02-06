@@ -38,6 +38,32 @@ $ sudo easy_install --upgrade androidviewclient
 ```
 Using PIP
 ------------------
+
+### From distribution
+Run
+
+    pip install androidviewclient
+
+Latest versions use `matplotlib` as a dependency and its installation may require you have python development environment installed. So if you are receiving an error like this
+
+```
+ error: command 'x86_64-linux-gnu-gcc' failed with exit status 1
+  
+  ----------------------------------------
+  Failed building wheel for subprocess32
+  Running setup.py clean for subprocess32
+Failed to build subprocess32
+Installing collected packages: subprocess32, pytz, six, python-dateutil, cycler, numpy, matplotlib
+
+```
+
+you should install `python-dev`
+
+    sudo apt install python-dev
+
+and retry the `pip` command.
+
+### From source
 When installing the tool for the first time run the following commands respectively:
 
 1. sudo apt-get install python-pip
