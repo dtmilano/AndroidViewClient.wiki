@@ -210,12 +210,12 @@ This examples uses *UiAutomator* as the API 16 present in the emulator allows it
 ### Command line
 The following command line creates the script not using IDs, using content description regexps to find the views and using the AndroidViewClient jar file
 
-    $ culebra -i false -d true -r -j true
+    $ culebra -i false -d true -r
 
 the script obtained is
 
 ``` python
-#! /usr/bin/env shebang monkeyrunner -plugin $ANDROID_VIEW_CLIENT_HOME/bin/androidviewclient-2.3.11.jar @!
+#! /usr/bin/env python
 # -*- coding: utf-8 -*-
 '''
 Copyright (C) 2013  Diego Torres Milano
@@ -240,7 +240,6 @@ import os
 
 from com.dtmilano.android.viewclient import ViewClient
 
-from com.android.monkeyrunner import MonkeyRunner, MonkeyDevice
   
 device, serialno = ViewClient.connectToDeviceOrExit()
 vc = ViewClient(device, serialno)
