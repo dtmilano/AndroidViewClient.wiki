@@ -249,7 +249,7 @@ Source
 >
 > See the [[dump]] for details.
 
-We call this script `dump.py`
+We call this script `simple-dump.py`
 
 ```python
 #! /usr/bin/env python
@@ -278,7 +278,7 @@ Result
 ------
 Running the previous script as:
 
-    $ ./dump.py [serialno]
+    $ ./simple-dump.py [serialno]
 
 produces:
 
