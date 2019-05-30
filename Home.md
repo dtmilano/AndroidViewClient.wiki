@@ -11,14 +11,42 @@ Test script creation can be even further simplified and automated by using [[Cul
 
 Installation
 ============
+Using a virtual environment
+---------------------------
+It is usually convenient to use a virtual environment to easily switch between multiple versions of Python if the one installed in your system or the one required by other tools is different.
+
+While a port of **AndroidViewClient** to Python 3 is on its way (check [py2to3](https://github.com/dtmilano/AndroidViewClient/tree/py2to3) branch) it still requires Python 2.7.x and a virtual environment would isolate your system from this dependency.
+
+> **INFORMATION**: This is the preferred installation method
+
+For example, install [pyenv](https://github.com/pyenv/pyenv) as indicated by its documentation.
+
+Then
+
+```
+$ mkdir avc-workdir
+$ cd avc-workdir
+$ pyenv install 2.7.15
+$ pyenv local 2.7.15
+$ pip install androidviewclient
+```
+
+and if everything went well
+
+```
+$ culebra --version
+culebra 15.5.1
+```
+
+That's it! You have a working installation of **AndroidViewClient** that you can upgrade using `pip`.
 
 Using easy_install
 ------------------
 There are a lot of ways of installing or upgrading **AndroidViewClient** but this is perhaps the easiest one, no wonder why the command name just mentions it.
 
-> **INFORMATION**: This is the preferred installation method
 
-This method install the latest release version of **AndroidViewClient**.
+
+This method installs the latest release version of **AndroidViewClient**.
 If you don't have `easy_install` installed install the package `python-setuptools`
 
 ```
