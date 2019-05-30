@@ -237,14 +237,14 @@ The complete set of examples can be found [here](https://github.com/dtmilano/And
 
 Device
 ------
-The device shows several shortcuts, like Email, Camera, Settings, Gallery and the Clock widget.
+The device shows several shortcuts, like Phone, Messages, Play Store, Chrome, etc.
 
 [[images/emulator-launcher-shortcuts.png|width=300px]]
 
 Source
 ------
 
-> `dump.py` has evolved from this simple script to a full fledged tool that has been moved to 
+> `dump.py` has evolved from this simple script to a full-fledged tool that has been moved to 
 > the `tools` directory.
 >
 > See the [[dump]] for details.
@@ -282,18 +282,22 @@ Running the previous script as:
 
 produces:
 
-      ...
-      com.android.launcher2.CellLayout id/cell3 None
-                  com.android.launcher2.ShortcutAndWidgetContainer NO_ID None
-                     com.android.launcher2.BubbleTextView NO_ID Email
-                     com.android.launcher2.LauncherAppWidgetHostView NO_ID None
-                        android.widget.AnalogClock id/0x7f0f0014 None
-                     com.android.launcher2.BubbleTextView NO_ID Camera
-                     com.android.launcher2.BubbleTextView NO_ID Settings
-                     com.android.launcher2.BubbleTextView NO_ID Gallery
-                     com.android.launcher2.LauncherAppWidgetHostView NO_ID None
-                        android.widget.LinearLayout id/0x7f080167 None
-      ...
+```
+android.widget.FrameLayout  
+   com.android.launcher3.Workspace com.google.android.apps.nexuslauncher:id/workspace 
+      android.widget.FrameLayout com.google.android.apps.nexuslauncher:id/search_container_workspace 
+         android.widget.TextView com.google.android.apps.nexuslauncher:id/clock Wednesday, May 29
+         android.widget.LinearLayout com.google.android.apps.nexuslauncher:id/title_weather_content 
+            android.widget.TextView com.google.android.apps.nexuslauncher:id/title_weather_text 57°F
+   android.widget.ImageView com.google.android.apps.nexuslauncher:id/all_apps_handle 
+   android.view.ViewGroup com.google.android.apps.nexuslauncher:id/layout 
+      android.widget.TextView  Phone
+      android.widget.TextView  Messages
+      android.widget.TextView  Play Store
+      android.widget.TextView  Chrome
+      android.widget.TextView  Culebra Tester
+   android.widget.FrameLayout com.google.android.apps.nexuslauncher:id/search_container_hotseat 
+```
 
 License
 =======
