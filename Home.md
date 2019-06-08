@@ -299,6 +299,37 @@ android.widget.FrameLayout
    android.widget.FrameLayout com.google.android.apps.nexuslauncher:id/search_container_hotseat 
 ```
 
+Interact
+--------
+To complete our simple example let's say we want to touch **Chrome** shortcut to open the application. We can name this script `simple-interaction.py`
+
+```python
+#! /usr/bin/env python
+# -*- coding: utf-8 -*-
+"""
+Copyright (C) 2019  Diego Torres Milano
+Created on Jun 7, 2019
+  
+@author: diego
+"""
+
+from com.dtmilano.android.viewclient import ViewClient
+
+vc = ViewClient(*ViewClient.connectToDeviceOrExit())
+vc.dump(window=-1)
+vc.findViewWithContentDescriptionOrRaise(u'''Chrome''').touch()
+```
+
+Result
+------
+Running the previous script as:
+
+    $ ./simple-interaction.py [serialno]
+
+produces:
+
+[[images/simple-interaction.png|width=300px]]
+
 License
 =======
 Copyright (C) 2012-2019  Diego Torres Milano
