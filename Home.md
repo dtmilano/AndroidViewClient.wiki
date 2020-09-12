@@ -15,13 +15,31 @@ Using a virtual environment
 ---------------------------
 It is usually convenient to use a virtual environment to easily switch between multiple versions of Python if the one installed in your system or the one required by other tools is different.
 
-While a port of **AndroidViewClient** to Python 3 is on its way (check [py2to3](https://github.com/dtmilano/AndroidViewClient/tree/py2to3) branch) it still requires Python 2.7.x and a virtual environment would isolate your system from this dependency.
+**AndroidViewClient** supports Python 3 and Python 2.7.x and a virtual environment would isolate your system from this dependency.
 
-> **INFORMATION**: This is the preferred installation method
+> ℹ️ This is the preferred installation method
 
 For example, install [pyenv](https://github.com/pyenv/pyenv) as indicated by its documentation.
 
-Then
+### Python 3
+```
+$ mkdir avc-workdir
+$ cd avc-workdir
+$ pyenv install 3.7.3
+$ pyenv local 3.7.3
+$ pip3 install --pre androidviewclient --upgrade
+```
+
+and if everything went well
+
+```
+$ culebra --version
+culebra 20.0.0b4
+```
+
+That's it! You have a working installation of **AndroidViewClient** that you can upgrade using `pip`. 🙌
+
+### Python 2.7.x
 
 ```
 $ mkdir avc-workdir
@@ -38,7 +56,7 @@ $ culebra --version
 culebra 15.5.1
 ```
 
-That's it! You have a working installation of **AndroidViewClient** that you can upgrade using `pip`.
+That's it! You have a working installation of **AndroidViewClient** that you can upgrade using `pip`. 🙌
 
 Using easy_install
 ------------------
