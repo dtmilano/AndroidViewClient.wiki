@@ -17,7 +17,7 @@ It is usually convenient to use a virtual environment to easily switch between m
 
 **AndroidViewClient** supports Python 3 and Python 2.7.x and a virtual environment would isolate your system from this dependency.
 
-> ℹ️ This is the preferred installation method
+> ℹ️  This is the preferred installation method
 
 For example, install [pyenv](https://github.com/pyenv/pyenv) as indicated by its documentation.
 
