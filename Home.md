@@ -128,7 +128,7 @@ and follow the provided instructions under "_Windows (simplified)_".
 
 
 Darpan Dodiya has written an excellent setup tutorial for Windows:  
-[How To Install, Setup And Use AndroidViewClient On Windows](http://www.darpandodiya.com/code/setup-androidviewclient-windows/)
+[How To Install, Setup And Use AndroidViewClient On Windows](https://darpan.blog/code/setup-androidviewclient-windows/)
 
 
 Alternative methods
