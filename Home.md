@@ -27,9 +27,9 @@ For example, install [pyenv](https://github.com/pyenv/pyenv) as indicated by its
 ```
 $ mkdir avc-workdir
 $ cd avc-workdir
-$ pyenv install 3.7.3
-$ pyenv local 3.7.3
-$ pip3 install --pre androidviewclient --upgrade
+$ pyenv install 3.x
+$ pyenv local 3.x
+$ pip3 install androidviewclient --upgrade
 ```
 
 and if everything went well
