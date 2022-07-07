@@ -176,7 +176,7 @@ There is a simple script in examples that would help you do this verification.
 
     $ cd /path/to/androidviewclient
     $ cd examples
-    $ python check-import.py
+    $ python3 check-import.py
 
 if everything is fine, you will receive
 
