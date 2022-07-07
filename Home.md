@@ -243,6 +243,8 @@ Depending on various conditions some implementation may be the correct for your 
 
 [[images/select-implementation-activity-diagram.png|width=800px]]
 
+[[images/mermaid-diagram-2022-07-06-221310.svg|width=800px]]
+
 View [full size image](https://raw.github.com/wiki/dtmilano/AndroidViewClient/images/select-implementation-activity-diagram.png)
 
 See also:
