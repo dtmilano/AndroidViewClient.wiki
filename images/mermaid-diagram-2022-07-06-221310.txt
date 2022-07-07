@@ -1,0 +1,38 @@
+stateDiagram-v2
+    state if_state0 <<choice>>
+    state if_state1 <<choice>>
+    state if_state2 <<choice>>
+    state if_state3 <<choice>>
+    state if_state4 <<choice>>
+
+    S0: Android API >= 26?
+    S1: Android API >= 19?
+    S2: Android API >= 16?
+    S3: Can install APKs?
+    S4: Need IDs?
+    S5: force ViewServer use
+    S6: use UiAutomator
+    S7: use ViewServer
+    S10: use CulebraTester2-public
+    S99: use AndroidViewClient/culebra
+
+    [*] --> S0
+    S0 --> if_state0
+    if_state0 --> S1: < 26
+    if_state0 --> S3: >= 26
+    S1  --> if_state1
+    if_state1 --> S2: < 19
+    if_state1 --> S6 : >= 19
+    S2 --> if_state2
+    S3 --> if_state4
+    if_state2 --> S7: < 16
+    if_state2 --> S4: >= 16
+    S4 --> if_state3
+    if_state3 --> S5: yes
+    if_state3 --> S6: no
+    S6 --> S99
+    if_state4 --> S6: no
+    if_state4 --> S10: yes
+    S7 --> S99
+    S10 --> S99
+    S99 --> [*]
