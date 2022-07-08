@@ -34,5 +34,6 @@ stateDiagram-v2
     if_state4 --> S6: no
     if_state4 --> S10: yes
     S7 --> S99
+    S5 --> S99
     S10 --> S99
     S99 --> [*]
