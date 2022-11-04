@@ -39,7 +39,7 @@ $ culebra --version
 culebra 20.0.0b4
 ```
 
-That's it! You have a working installation of **AndroidViewClient** that you can upgrade using `pip`. 🙌
+That's it! You have a working installation of **AndroidViewClient** that you can upgrade it later using `pip` too. 🙌
 
 ### Python 2.7.x
 
