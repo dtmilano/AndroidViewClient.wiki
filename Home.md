@@ -1,4 +1,4 @@
-💁‍♀️ Participate in [Discussion](https://github.com/dtmilano/AndroidViewClient/discussions) where you can see Announcements, Polls, Q&A, etc.
+💁‍♀️ Participate in [Discussions](https://github.com/dtmilano/AndroidViewClient/discussions) where you can see Announcements, Polls, Q&A, etc.
 
 AndroidViewClient
 =================
