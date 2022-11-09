@@ -1,4 +1,4 @@
-[![Stand With Ukraine](https://raw.githubusercontent.com/vshymanskyy/StandWithUkraine/main/banner2-direct.svg)](https://standwithukraine.pp.ua)
+💁‍♀️ Participate in [Discussion](https://github.com/dtmilano/AndroidViewClient/discussions) where you can see Announcements, Polls, Q&A, etc.
 
 AndroidViewClient
 =================
