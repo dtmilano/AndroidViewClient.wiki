@@ -6,7 +6,7 @@ Check [Screencasts and videos](https://github.com/dtmilano/AndroidViewClient/wik
 
 | Important |
 |:----------|
-|  <img src="https://github.com/dtmilano/AndroidViewClient/wiki/images/CulebraTester-Hierarchy.png" align="left"> If you are looking for **CulebraTester** web based UI and the new Java UiAutomator, Java Espresso, Kotlin, javascript and python generators please visit [culebra.dtmilano.com](http://culebra.dtmilano.com/), this page is about the python and Tkinter UI. **This is no longer available and only supported for existing users but we are working on a replacements as described [here](https://github.com/dtmilano/CulebraTester2-public#ui).** |
+|  <img src="https://github.com/dtmilano/AndroidViewClient/wiki/images/CulebraTester-Hierarchy.png" align="left"> ~~If you are looking for **CulebraTester** web based UI and the new Java UiAutomator, Java Espresso, Kotlin, javascript and python generators please visit [culebra.dtmilano.com](http://culebra.dtmilano.com/), this page is about the python and Tkinter UI.~~ **This is no longer available and only supported for existing users but we are working on a replacements as described [here](https://github.com/dtmilano/CulebraTester2-public#ui).** |
 
 
 The GUI has many features that help testers and developers manipulating their devices or test-agents by just using a (mouse & keyboard) while creating ready-to-execute script in the background and save it as a python file.
