@@ -11,6 +11,8 @@ Interaction with Views is completely device independent and you don't have to ta
 **AndroidViewClient** is commonly used to create tests scripts but can be in stand-alone scripts as well.
 Test script creation can be even further simplified and automated by using [[Culebra]]. Culebra is fully described in its own page.
 
+Check [Examples](https://github.com/dtmilano/AndroidViewClient/wiki/Resources#examples) and [Screencasts and videos](https://github.com/dtmilano/AndroidViewClient/wiki/Resources#screencasts-and-videos) page to see it in action.
+
 Installation
 ============
 Using a virtual environment
