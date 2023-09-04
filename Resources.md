@@ -3,6 +3,8 @@ Internal Resources
 Examples
 --------
   * [culebra-calculator-simple-test](images/culebra-calculator-simple-test.gif) (_source [culebra-calculator-simple-test.py](https://github.com/dtmilano/AndroidViewClient/blob/master/examples/helper/culebra/culebra-calculator-simple-test.py)_)
+  * [culebra-start-activity](images/culebra-start-activity.gif) (_source [culebra-start-activity.py](https://github.com/dtmilano/AndroidViewClient/blob/master/examples/helper/culebra/culebra-start-activity.py)_)
+  * [culebra-take-snapshot](images/culebra-take-snapshot.gif) (_source [culebra-take-snapshot.py](https://github.com/dtmilano/AndroidViewClient/blob/master/examples/helper/culebra/culebra-take-snapshot.py)_)
 
 
 External Resources
