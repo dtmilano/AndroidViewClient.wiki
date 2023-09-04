@@ -1,9 +1,15 @@
+Internal Resources
+==================
+Examples
+--------
+  * [culebra-calculator-simple-test](images/culebra-calculator-simple-test.gif)
+
+
 External Resources
 ==================
 
 Screencasts and videos
 ----------------------
-  * [culebra-calculator-simple-test](images/culebra-calculator-simple-test.gif)
   * [AndroidViewClient setting display brightness with statusbar](http://www.youtube.com/watch?v=A6gNnO9Z0h4&feature=plcp)
   * [AndroidViewClient setting display brighness](http://www.youtube.com/watch?v=JmnpgF-pVh4&feature=plcp)
   * [Culebra GUI: Multi device tests](http://youtu.be/tbO4Zh2W1yM)
