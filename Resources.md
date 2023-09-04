@@ -2,7 +2,7 @@ Internal Resources
 ==================
 Examples
 --------
-  * [culebra-calculator-simple-test](images/culebra-calculator-simple-test.gif) (source [culebra-calculator-simple-test.py](https://github.com/dtmilano/AndroidViewClient/blob/master/examples/helper/culebra/culebra-calculator-simple-test.py))
+  * [culebra-calculator-simple-test](images/culebra-calculator-simple-test.gif) (_source [culebra-calculator-simple-test.py](https://github.com/dtmilano/AndroidViewClient/blob/master/examples/helper/culebra/culebra-calculator-simple-test.py)_)
 
 
 External Resources
