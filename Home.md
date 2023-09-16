@@ -353,7 +353,7 @@ produces:
 
 License
 =======
-Copyright (C) 2012-2019  Diego Torres Milano
+Copyright (C) 2012-2023  Diego Torres Milano
 
 Licensed under the Apache License, Version 2.0 (the "License");
 you may not use this file except in compliance with the License.
