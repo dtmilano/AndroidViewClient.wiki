@@ -174,6 +174,8 @@ Verifying environment setup
 ===========================
 Before you begin, you can verify that your environment has been correctly setup after following the steps mentioned in [_*Installation*_](https://github.com/dtmilano/AndroidViewClient/wiki#installation).
 
+> 💁‍♀️ If you installed via `pip` you can skip this step as everything will be fine already
+
 There is a simple script in examples that would help you do this verification.
 
     $ cd /path/to/androidviewclient
