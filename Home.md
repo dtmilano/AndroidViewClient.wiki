@@ -165,8 +165,12 @@ dump
 
 culebra
 -------
+Check [culebra](https://github.com/dtmilano/AndroidViewClient/wiki/culebra) wiki page or run
 
     $ culebra --help
+
+to see the available command line options.
+
 
 [[Culebra GUI]] also provides an easy way of getting started. 
 
